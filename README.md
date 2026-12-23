@@ -1,0 +1,94 @@
+# Awesome AI Alternatives
+
+**English** | [简体中文](README.zh-CN.md)
+
+[![Maintained by Chuzoly](https://img.shields.io/badge/maintained%20by-Chuzoly-6c5ce7)](https://chuzoly.com/en/alternatives/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Tools](https://img.shields.io/badge/paid%20tools-27-blue)](#contents) [![Data](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+
+A curated list of **free and cheaper alternatives to 27 popular paid AI tools**, including ChatGPT, Claude, Midjourney, Canva, Cursor, Suno, Zapier and more. Every alternative comes from the checked tool catalog of [Chuzoly](https://chuzoly.com/en/), and the prices below are official prices verified on the vendors' pricing pages (October–December 2026). For interactive side-by-side comparisons, free-plan details and a monthly cost calculator, open the matching page on [Chuzoly AI Alternatives](https://chuzoly.com/en/alternatives/).
+
+## Contents
+
+- [AI Chat & Writing](#ai-chat--writing) (6)
+- [AI Search & Translation](#ai-search--translation) (2)
+- [Image & Design](#image--design) (4)
+- [Video & Audio](#video--audio) (7)
+- [Coding & App Builders](#coding--app-builders) (3)
+- [Productivity, Meetings & Automation](#productivity-meetings--automation) (5)
+- [More from Chuzoly](#more-from-chuzoly)
+- [Contributing](#contributing)
+
+> **How to read the tables.** *Official price* is the vendor's published price in its billing currency. Tools billed in Malaysian ringgit (Malaysia prices) are shown in RM. Alternatives are listed in Chuzoly's order (first = overall pick). Most alternatives have a free plan; those without one are marked.
+
+## AI Chat & Writing
+
+| Paid tool | Official price (verified) | Free & cheaper alternatives | Full comparison |
+| --- | --- | --- | --- |
+| **ChatGPT** | Go US$8/mo · Plus US$20/mo · Pro from US$100/mo | Google Gemini · Claude · Perplexity · Microsoft Copilot · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/chatgpt/) |
+| **Claude** | Pro US$20/mo monthly, or US$17/mo billed yearly (US$200/yr) · Max US$100/mo | ChatGPT · Google Gemini · DeepSeek · Kimi · Perplexity | [Compare →](https://chuzoly.com/en/alternatives/claude/) |
+| **Google Gemini** | Google AI Plus RM23.99/mo · AI Pro RM97.99/mo · AI Ultra from RM429.99/mo (Malaysia prices) | ChatGPT · Claude · Microsoft Copilot · Perplexity · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/gemini/) |
+| **DeepSeek** | No monthly subscription: web/app chat is free; API is pay-as-you-go per token | ChatGPT · Google Gemini · Claude · Kimi · Qwen | [Compare →](https://chuzoly.com/en/alternatives/deepseek/) |
+| **Grammarly** | Pro US$30/member/mo monthly, or US$12/member/mo billed annually | QuillBot · Wordtune · ChatGPT · Google Gemini · Claude | [Compare →](https://chuzoly.com/en/alternatives/grammarly/) |
+| **QuillBot** | Premium US$19.95/mo, or US$8.33/mo billed US$99.95/yr (varies by region) | Grammarly · Wordtune · ChatGPT · Claude · Google Gemini | [Compare →](https://chuzoly.com/en/alternatives/quillbot/) |
+
+## AI Search & Translation
+
+| Paid tool | Official price (verified) | Free & cheaper alternatives | Full comparison |
+| --- | --- | --- | --- |
+| **Perplexity** | Pro US$17/mo billed yearly · Max US$167/mo billed yearly | ChatGPT · Google Gemini · Claude · Gemini Notebook (formerly NotebookLM) · Consensus | [Compare →](https://chuzoly.com/en/alternatives/perplexity/) |
+| **DeepL** | Individual US$10.49/mo, or US$8.74/mo billed annually (US$104.88/yr) · Team US$34.49/user/mo | Immersive Translate · ChatGPT · Google Gemini · Claude · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/deepl/) |
+
+## Image & Design
+
+| Paid tool | Official price (verified) | Free & cheaper alternatives | Full comparison |
+| --- | --- | --- | --- |
+| **Midjourney** | Basic US$10/mo, or US$8/mo billed yearly (US$96/yr) · Standard US$30/mo | Adobe Firefly · Leonardo.Ai · Ideogram · Krea · Recraft | [Compare →](https://chuzoly.com/en/alternatives/midjourney/) |
+| **Adobe Firefly** | Standard RM47.96/mo incl. SST · Pro RM95.98/mo (Malaysia prices) | Midjourney (no free plan) · Ideogram · Leonardo.Ai · Krea · Microsoft Designer | [Compare →](https://chuzoly.com/en/alternatives/adobe-firefly/) |
+| **Canva** | Pro RM250/yr (1 person) · Business RM420/yr per person (Malaysia prices) | Adobe Express · Microsoft Designer · Kittl · Gamma · Recraft | [Compare →](https://chuzoly.com/en/alternatives/canva/) |
+| **Adobe Express** | Premium RM47.96/mo (Malaysia price) | Canva · Microsoft Designer · CapCut · Kittl · Recraft | [Compare →](https://chuzoly.com/en/alternatives/adobe-express/) |
+
+## Video & Audio
+
+| Paid tool | Official price (verified) | Free & cheaper alternatives | Full comparison |
+| --- | --- | --- | --- |
+| **Runway** | Standard US$15/mo, or US$12/mo billed annually · Pro US$35/mo | Kling AI (no free plan) · Hailuo AI (free trial only) · Vidu · Luma AI (no free plan) · Pika (no free plan) | [Compare →](https://chuzoly.com/en/alternatives/runway/) |
+| **Descript** | Hobbyist US$24/person/mo, or US$16/person/mo billed annually · Creator US$35/person/mo | CapCut · VEED · OpusClip · Adobe Podcast · Runway | [Compare →](https://chuzoly.com/en/alternatives/descript/) |
+| **CapCut** | Pro US$19.99/mo, or US$179.99/yr (≈US$15/mo) · Ultra US$79/mo | Descript · VEED · OpusClip · Adobe Express · Canva | [Compare →](https://chuzoly.com/en/alternatives/capcut/) |
+| **HeyGen** | Creator US$29/mo, or US$24/mo paid annually · Pro from US$49/mo | Synthesia · VEED · CapCut · Descript · ElevenLabs | [Compare →](https://chuzoly.com/en/alternatives/heygen/) |
+| **Synthesia** | Starter US$29/mo, or US$18/mo billed yearly (US$216/yr) · Pro US$89/mo (standard USD list; some countries pay less) | HeyGen · VEED · CapCut · Descript · Runway | [Compare →](https://chuzoly.com/en/alternatives/synthesia/) |
+| **ElevenLabs** | Starter US$6/mo, or US$5/mo billed yearly (US$60/yr) · Creator US$22/mo (taxes extra) | Murf AI · Fish Audio · HeyGen · Adobe Podcast | [Compare →](https://chuzoly.com/en/alternatives/elevenlabs/) |
+| **Suno** | Pro US$10/mo, or US$8/mo billed yearly (US$96/yr) · Premier US$30/mo | Stable Audio · ACE Music · ElevenLabs · Fish Audio | [Compare →](https://chuzoly.com/en/alternatives/suno/) |
+
+## Coding & App Builders
+
+| Paid tool | Official price (verified) | Free & cheaper alternatives | Full comparison |
+| --- | --- | --- | --- |
+| **Grok Build (Cursor)** | Grok Plus US$8/mo (includes Grok Build; excl. taxes) · Grok Premium US$30/mo | GitHub Copilot · OpenAI Codex · Trae · Cline · Aider | [Compare →](https://chuzoly.com/en/alternatives/cursor/) |
+| **GitHub Copilot** | Pro US$10/user/mo · Pro+ US$39/user/mo | Grok Build (Cursor) · OpenAI Codex · Trae · Cline · Aider | [Compare →](https://chuzoly.com/en/alternatives/github-copilot/) |
+| **Lovable** | Pro US$25/mo, or US$21/mo billed yearly (US$250/yr) · Business US$50/mo | Bolt.new · v0 · Replit · Grok Build (Cursor) · Claude Code (no free plan) | [Compare →](https://chuzoly.com/en/alternatives/lovable/) |
+
+## Productivity, Meetings & Automation
+
+| Paid tool | Official price (verified) | Free & cheaper alternatives | Full comparison |
+| --- | --- | --- | --- |
+| **Microsoft Copilot** | Individual plans from US$9.99/mo (US price) · Malaysia: Microsoft 365 Personal (includes Copilot) RM44/mo or RM440/yr | Google Gemini · ChatGPT · WPS Office · Claude · Gamma | [Compare →](https://chuzoly.com/en/alternatives/microsoft-copilot/) |
+| **Notion** | Plus US$10/seat/mo · Business US$20/seat/mo | WPS Office · Gamma · Microsoft Copilot · Gemini Notebook (formerly NotebookLM) · Otter.ai | [Compare →](https://chuzoly.com/en/alternatives/notion/) |
+| **Gamma** | Plus US$9/mo billed yearly (US$108/yr) · Pro US$18/mo billed yearly (US$216/yr) | Canva · Microsoft Copilot · Napkin AI · Beautiful.ai (free trial only) · WPS Office | [Compare →](https://chuzoly.com/en/alternatives/gamma/) |
+| **Otter.ai** | Pro US$16.99/user/mo, or US$8.33/user/mo billed annually · Business US$30/user/mo | Fireflies.ai · tl;dv · Granola · Notion | [Compare →](https://chuzoly.com/en/alternatives/otter/) |
+| **Zapier** | Professional from US$29.99/mo, or from US$19.99/mo billed annually (750 tasks) · Team from US$103.50/mo | Make · n8n · Dify · Coze · Botpress | [Compare →](https://chuzoly.com/en/alternatives/zapier/) |
+
+## More from Chuzoly
+
+- [Chuzoly](https://chuzoly.com/en/): find the right AI tool for your task
+- [AI Alternatives Hub](https://chuzoly.com/en/alternatives/): all alternatives guides with filters for free plans and cheaper options
+- [AI Tool Comparisons](https://chuzoly.com/en/compare/): head-to-head comparisons
+- [Malaysia AI Pricing & Monthly Cost Calculator](https://chuzoly.com/en/malaysia-ai-pricing/): verified AI plan prices and an RM monthly cost calculator
+- [Submit a Tool](https://chuzoly.com/en/submit/): suggest an AI tool
+- Structured data for this list: [data/alternatives.json](data/alternatives.json)
+
+## Contributing
+
+Suggestions are welcome. Open an issue or pull request, or submit a tool at [chuzoly.com/en/submit](https://chuzoly.com/en/submit/). See [CONTRIBUTING.md](CONTRIBUTING.md). Prices change, so always confirm on the vendor's pricing page before you pay.
+
+## License
+
+[MIT](LICENSE) © 2026 Chuzoly. Product names and trademarks belong to their respective owners.

@@ -1,0 +1,1601 @@
+{
+  "name": "Awesome AI Alternatives",
+  "maintained_by": "Chuzoly",
+  "source": "https://chuzoly.com/en/alternatives/",
+  "updated_at": "2026-12-23",
+  "price_note": "Official prices verified on vendor pricing pages, Oct–Dec 2026. Tools billed in MYR show official Malaysia prices. Always confirm on the vendor site before paying.",
+  "count": 27,
+  "categories": [
+    {
+      "id": "chat-writing",
+      "name_en": "AI Chat & Writing",
+      "name_zh": "AI 对话与写作"
+    },
+    {
+      "id": "search-translation",
+      "name_en": "AI Search & Translation",
+      "name_zh": "AI 搜索与翻译"
+    },
+    {
+      "id": "image-design",
+      "name_en": "Image & Design",
+      "name_zh": "图片与设计"
+    },
+    {
+      "id": "video-audio",
+      "name_en": "Video & Audio",
+      "name_zh": "视频与音频"
+    },
+    {
+      "id": "coding",
+      "name_en": "Coding & App Builders",
+      "name_zh": "编程与应用生成"
+    },
+    {
+      "id": "productivity",
+      "name_en": "Productivity, Meetings & Automation",
+      "name_zh": "效率、会议与自动化"
+    }
+  ],
+  "entries": [
+    {
+      "tool": "ChatGPT",
+      "slug": "chatgpt",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 8,
+      "official_price": {
+        "en": "Go US$8/mo · Plus US$20/mo · Pro from US$100/mo",
+        "zh": "Go US$8/月 · Plus US$20/月 · Pro US$100/月起"
+      },
+      "plans": [
+        {
+          "plan": "Go",
+          "usd_per_month": 8
+        },
+        {
+          "plan": "Plus",
+          "usd_per_month": 20
+        },
+        {
+          "plan": "Pro (from)",
+          "usd_per_month": 100
+        }
+      ],
+      "price_checked": "2026-12-04",
+      "alternatives": [
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "Perplexity",
+          "slug": "perplexity",
+          "free_plan": true
+        },
+        {
+          "name": "Microsoft Copilot",
+          "slug": "microsoft-copilot",
+          "free_plan": true
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/chatgpt/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/chatgpt/"
+    },
+    {
+      "tool": "Claude",
+      "slug": "claude",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 17,
+      "official_price": {
+        "en": "Pro US$20/mo monthly, or US$17/mo billed yearly (US$200/yr) · Max US$100/mo",
+        "zh": "Pro 按月 US$20/月，或按年 US$17/月（每年 US$200）· Max US$100/月"
+      },
+      "plans": [
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 20
+        },
+        {
+          "plan": "Pro (yearly)",
+          "usd_per_month": 17,
+          "usd_per_year": 200
+        },
+        {
+          "plan": "Max",
+          "usd_per_month": 100
+        },
+        {
+          "plan": "Ultra",
+          "usd_per_month": 200
+        }
+      ],
+      "price_checked": "2026-12-11",
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        },
+        {
+          "name": "Kimi",
+          "slug": "kimi",
+          "free_plan": true
+        },
+        {
+          "name": "Perplexity",
+          "slug": "perplexity",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/claude/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/claude/"
+    },
+    {
+      "tool": "Google Gemini",
+      "slug": "gemini",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": "MYR",
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Google AI Plus RM23.99/mo · AI Pro RM97.99/mo · AI Ultra from RM429.99/mo (Malaysia prices)",
+        "zh": "Google AI Plus RM23.99/月 · AI Pro RM97.99/月 · AI Ultra RM429.99/月起（马来西亚价格）"
+      },
+      "plans": [
+        {
+          "plan": "Google AI Plus",
+          "myr": "RM23.99"
+        },
+        {
+          "plan": "Google AI Pro",
+          "myr": "RM97.99"
+        },
+        {
+          "plan": "Google AI Ultra (from)",
+          "myr": "RM429.99"
+        }
+      ],
+      "price_checked": null,
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "Microsoft Copilot",
+          "slug": "microsoft-copilot",
+          "free_plan": true
+        },
+        {
+          "name": "Perplexity",
+          "slug": "perplexity",
+          "free_plan": true
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/gemini/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/gemini/"
+    },
+    {
+      "tool": "Perplexity",
+      "slug": "perplexity",
+      "category": "search-translation",
+      "category_name": {
+        "en": "AI Search & Translation",
+        "zh": "AI 搜索与翻译"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 17,
+      "official_price": {
+        "en": "Pro US$17/mo billed yearly · Max US$167/mo billed yearly",
+        "zh": "Pro 按年付 US$17/月 · Max 按年付 US$167/月"
+      },
+      "plans": [
+        {
+          "plan": "Pro (billed yearly)",
+          "usd_per_month": 17
+        },
+        {
+          "plan": "Max (billed yearly)",
+          "usd_per_month": 167
+        }
+      ],
+      "price_checked": "2026-10-27",
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "Gemini Notebook (formerly NotebookLM)",
+          "slug": "notebooklm",
+          "free_plan": true
+        },
+        {
+          "name": "Consensus",
+          "slug": "consensus",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/perplexity/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/perplexity/"
+    },
+    {
+      "tool": "Microsoft Copilot",
+      "slug": "microsoft-copilot",
+      "category": "productivity",
+      "category_name": {
+        "en": "Productivity, Meetings & Automation",
+        "zh": "效率、会议与自动化"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 9.99,
+      "official_price": {
+        "en": "Individual plans from US$9.99/mo (US price) · Malaysia: Microsoft 365 Personal (includes Copilot) RM44/mo or RM440/yr",
+        "zh": "个人方案 US$9.99/月起（美国价格）· 马来西亚：Microsoft 365 个人版（含 Copilot）RM44/月或 RM440/年"
+      },
+      "plans": [
+        {
+          "plan": "Individual (from, US price)",
+          "usd_per_month": 9.99
+        },
+        {
+          "plan": "Microsoft 365 Personal, Malaysia (monthly)",
+          "myr": "RM44"
+        },
+        {
+          "plan": "Microsoft 365 Personal, Malaysia (yearly)",
+          "myr": "RM440/yr"
+        }
+      ],
+      "price_checked": "2026-11-20",
+      "alternatives": [
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "WPS Office",
+          "slug": "wps",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "Gamma",
+          "slug": "gamma",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/microsoft-copilot/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/microsoft-copilot/"
+    },
+    {
+      "tool": "Midjourney",
+      "slug": "midjourney",
+      "category": "image-design",
+      "category_name": {
+        "en": "Image & Design",
+        "zh": "图片与设计"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 8,
+      "official_price": {
+        "en": "Basic US$10/mo, or US$8/mo billed yearly (US$96/yr) · Standard US$30/mo",
+        "zh": "Basic US$10/月，或按年 US$8/月（每年 US$96）· Standard US$30/月"
+      },
+      "plans": [
+        {
+          "plan": "Basic (monthly)",
+          "usd_per_month": 10
+        },
+        {
+          "plan": "Basic (yearly)",
+          "usd_per_month": 8,
+          "usd_per_year": 96
+        },
+        {
+          "plan": "Standard (monthly)",
+          "usd_per_month": 30
+        }
+      ],
+      "price_checked": "2026-12-11",
+      "alternatives": [
+        {
+          "name": "Adobe Firefly",
+          "slug": "adobe-firefly",
+          "free_plan": true
+        },
+        {
+          "name": "Leonardo.Ai",
+          "slug": "leonardo",
+          "free_plan": true
+        },
+        {
+          "name": "Ideogram",
+          "slug": "ideogram",
+          "free_plan": true
+        },
+        {
+          "name": "Krea",
+          "slug": "krea",
+          "free_plan": true
+        },
+        {
+          "name": "Recraft",
+          "slug": "recraft",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/midjourney/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/midjourney/"
+    },
+    {
+      "tool": "Adobe Firefly",
+      "slug": "adobe-firefly",
+      "category": "image-design",
+      "category_name": {
+        "en": "Image & Design",
+        "zh": "图片与设计"
+      },
+      "official_price_currency": "MYR",
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Standard RM47.96/mo incl. SST · Pro RM95.98/mo (Malaysia prices)",
+        "zh": "Standard RM47.96/月（含 SST）· Pro RM95.98/月（马来西亚价格）"
+      },
+      "plans": [
+        {
+          "plan": "Firefly Standard",
+          "myr": "RM47.96"
+        },
+        {
+          "plan": "Firefly Pro",
+          "myr": "RM95.98"
+        }
+      ],
+      "price_checked": null,
+      "alternatives": [
+        {
+          "name": "Midjourney",
+          "slug": "midjourney",
+          "free_plan": false
+        },
+        {
+          "name": "Ideogram",
+          "slug": "ideogram",
+          "free_plan": true
+        },
+        {
+          "name": "Leonardo.Ai",
+          "slug": "leonardo",
+          "free_plan": true
+        },
+        {
+          "name": "Krea",
+          "slug": "krea",
+          "free_plan": true
+        },
+        {
+          "name": "Microsoft Designer",
+          "slug": "microsoft-designer",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/adobe-firefly/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/adobe-firefly/"
+    },
+    {
+      "tool": "Canva",
+      "slug": "canva",
+      "category": "image-design",
+      "category_name": {
+        "en": "Image & Design",
+        "zh": "图片与设计"
+      },
+      "official_price_currency": "MYR",
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Pro RM250/yr (1 person) · Business RM420/yr per person (Malaysia prices)",
+        "zh": "Pro RM250/年（1 人）· Business RM420/年/人（马来西亚价格）"
+      },
+      "plans": [
+        {
+          "plan": "Canva Pro",
+          "myr": "RM250/yr"
+        },
+        {
+          "plan": "Canva Business",
+          "myr": "RM420/yr"
+        }
+      ],
+      "price_checked": null,
+      "alternatives": [
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "free_plan": true
+        },
+        {
+          "name": "Microsoft Designer",
+          "slug": "microsoft-designer",
+          "free_plan": true
+        },
+        {
+          "name": "Kittl",
+          "slug": "kittl",
+          "free_plan": true
+        },
+        {
+          "name": "Gamma",
+          "slug": "gamma",
+          "free_plan": true
+        },
+        {
+          "name": "Recraft",
+          "slug": "recraft",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/canva/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/canva/"
+    },
+    {
+      "tool": "Gamma",
+      "slug": "gamma",
+      "category": "productivity",
+      "category_name": {
+        "en": "Productivity, Meetings & Automation",
+        "zh": "效率、会议与自动化"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 9,
+      "official_price": {
+        "en": "Plus US$9/mo billed yearly (US$108/yr) · Pro US$18/mo billed yearly (US$216/yr)",
+        "zh": "Plus 按年付 US$9/月（每年 US$108）· Pro 按年付 US$18/月（每年 US$216）"
+      },
+      "plans": [
+        {
+          "plan": "Plus (yearly)",
+          "usd_per_month": 9,
+          "usd_per_year": 108
+        },
+        {
+          "plan": "Pro (yearly)",
+          "usd_per_month": 18,
+          "usd_per_year": 216
+        },
+        {
+          "plan": "Ultra (yearly)",
+          "usd_per_month": 90,
+          "usd_per_year": 1080
+        }
+      ],
+      "price_checked": "2026-12-11",
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "free_plan": true
+        },
+        {
+          "name": "Microsoft Copilot",
+          "slug": "microsoft-copilot",
+          "free_plan": true
+        },
+        {
+          "name": "Napkin AI",
+          "slug": "napkin",
+          "free_plan": true
+        },
+        {
+          "name": "Beautiful.ai",
+          "slug": "beautiful-ai",
+          "free_plan": "trial"
+        },
+        {
+          "name": "WPS Office",
+          "slug": "wps",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/gamma/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/gamma/"
+    },
+    {
+      "tool": "Grok Build (Cursor)",
+      "slug": "cursor",
+      "category": "coding",
+      "category_name": {
+        "en": "Coding & App Builders",
+        "zh": "编程与应用生成"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 8,
+      "official_price": {
+        "en": "Grok Plus US$8/mo (includes Grok Build; excl. taxes) · Grok Premium US$30/mo",
+        "zh": "Grok Plus US$8/月（含 Grok Build；不含税）· Grok Premium US$30/月"
+      },
+      "plans": [
+        {
+          "plan": "Grok Plus",
+          "usd_per_month": 8
+        },
+        {
+          "plan": "Grok Premium",
+          "usd_per_month": 30
+        },
+        {
+          "plan": "Grok Super",
+          "usd_per_month": 100
+        },
+        {
+          "plan": "Grok Ultra",
+          "usd_per_month": 200
+        }
+      ],
+      "price_checked": "2026-12-11",
+      "alternatives": [
+        {
+          "name": "GitHub Copilot",
+          "slug": "github-copilot",
+          "free_plan": true
+        },
+        {
+          "name": "OpenAI Codex",
+          "slug": "codex",
+          "free_plan": true
+        },
+        {
+          "name": "Trae",
+          "slug": "trae",
+          "free_plan": true
+        },
+        {
+          "name": "Cline",
+          "slug": "cline",
+          "free_plan": true,
+          "open_source": true
+        },
+        {
+          "name": "Aider",
+          "slug": "aider",
+          "free_plan": true,
+          "open_source": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/cursor/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/cursor/"
+    },
+    {
+      "tool": "GitHub Copilot",
+      "slug": "github-copilot",
+      "category": "coding",
+      "category_name": {
+        "en": "Coding & App Builders",
+        "zh": "编程与应用生成"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 10,
+      "official_price": {
+        "en": "Pro US$10/user/mo · Pro+ US$39/user/mo",
+        "zh": "Pro 每用户 US$10/月 · Pro+ 每用户 US$39/月"
+      },
+      "plans": [
+        {
+          "plan": "Copilot Pro",
+          "usd_per_month": 10
+        },
+        {
+          "plan": "Copilot Pro+",
+          "usd_per_month": 39
+        },
+        {
+          "plan": "Copilot Max",
+          "usd_per_month": 100
+        }
+      ],
+      "price_checked": "2026-12-11",
+      "alternatives": [
+        {
+          "name": "Grok Build (Cursor)",
+          "slug": "cursor",
+          "free_plan": true
+        },
+        {
+          "name": "OpenAI Codex",
+          "slug": "codex",
+          "free_plan": true
+        },
+        {
+          "name": "Trae",
+          "slug": "trae",
+          "free_plan": true
+        },
+        {
+          "name": "Cline",
+          "slug": "cline",
+          "free_plan": true,
+          "open_source": true
+        },
+        {
+          "name": "Aider",
+          "slug": "aider",
+          "free_plan": true,
+          "open_source": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/github-copilot/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/github-copilot/"
+    },
+    {
+      "tool": "ElevenLabs",
+      "slug": "elevenlabs",
+      "category": "video-audio",
+      "category_name": {
+        "en": "Video & Audio",
+        "zh": "视频与音频"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 5,
+      "official_price": {
+        "en": "Starter US$6/mo, or US$5/mo billed yearly (US$60/yr) · Creator US$22/mo (taxes extra)",
+        "zh": "Starter US$6/月，或按年 US$5/月（每年 US$60）· Creator US$22/月（不含税）"
+      },
+      "plans": [
+        {
+          "plan": "Starter (monthly)",
+          "usd_per_month": 6
+        },
+        {
+          "plan": "Starter (yearly)",
+          "usd_per_month": 5,
+          "usd_per_year": 60
+        },
+        {
+          "plan": "Creator (monthly)",
+          "usd_per_month": 22
+        }
+      ],
+      "price_checked": "2026-12-11",
+      "alternatives": [
+        {
+          "name": "Murf AI",
+          "slug": "murf",
+          "free_plan": true
+        },
+        {
+          "name": "Fish Audio",
+          "slug": "fish-audio",
+          "free_plan": true
+        },
+        {
+          "name": "HeyGen",
+          "slug": "heygen",
+          "free_plan": true
+        },
+        {
+          "name": "Adobe Podcast",
+          "slug": "adobe-podcast",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/elevenlabs/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/elevenlabs/"
+    },
+    {
+      "tool": "Grammarly",
+      "slug": "grammarly",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 12,
+      "official_price": {
+        "en": "Pro US$30/member/mo monthly, or US$12/member/mo billed annually",
+        "zh": "Pro 每成员按月 US$30/月，或按年付 US$12/月"
+      },
+      "plans": [
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 30
+        },
+        {
+          "plan": "Pro (billed annually)",
+          "usd_per_month": 12
+        }
+      ],
+      "price_checked": "2026-12-13",
+      "alternatives": [
+        {
+          "name": "QuillBot",
+          "slug": "quillbot",
+          "free_plan": true
+        },
+        {
+          "name": "Wordtune",
+          "slug": "wordtune",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/grammarly/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/grammarly/"
+    },
+    {
+      "tool": "Runway",
+      "slug": "runway",
+      "category": "video-audio",
+      "category_name": {
+        "en": "Video & Audio",
+        "zh": "视频与音频"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 12,
+      "official_price": {
+        "en": "Standard US$15/mo, or US$12/mo billed annually · Pro US$35/mo",
+        "zh": "Standard US$15/月，或按年付 US$12/月 · Pro US$35/月"
+      },
+      "plans": [
+        {
+          "plan": "Standard (monthly)",
+          "usd_per_month": 15
+        },
+        {
+          "plan": "Standard (billed annually)",
+          "usd_per_month": 12
+        },
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 35
+        }
+      ],
+      "price_checked": "2026-12-13",
+      "alternatives": [
+        {
+          "name": "Kling AI",
+          "slug": "kling",
+          "free_plan": false
+        },
+        {
+          "name": "Hailuo AI",
+          "slug": "hailuo",
+          "free_plan": "trial"
+        },
+        {
+          "name": "Vidu",
+          "slug": "vidu",
+          "free_plan": true
+        },
+        {
+          "name": "Luma AI",
+          "slug": "luma",
+          "free_plan": false
+        },
+        {
+          "name": "Pika",
+          "slug": "pika",
+          "free_plan": false
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/runway/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/runway/"
+    },
+    {
+      "tool": "Adobe Express",
+      "slug": "adobe-express",
+      "category": "image-design",
+      "category_name": {
+        "en": "Image & Design",
+        "zh": "图片与设计"
+      },
+      "official_price_currency": "MYR",
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Premium RM47.96/mo (Malaysia price)",
+        "zh": "Premium RM47.96/月（马来西亚价格）"
+      },
+      "plans": [
+        {
+          "plan": "Adobe Express Premium",
+          "myr": "RM47.96"
+        }
+      ],
+      "price_checked": null,
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "free_plan": true
+        },
+        {
+          "name": "Microsoft Designer",
+          "slug": "microsoft-designer",
+          "free_plan": true
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "free_plan": true
+        },
+        {
+          "name": "Kittl",
+          "slug": "kittl",
+          "free_plan": true
+        },
+        {
+          "name": "Recraft",
+          "slug": "recraft",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/adobe-express/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/adobe-express/"
+    },
+    {
+      "tool": "Otter.ai",
+      "slug": "otter",
+      "category": "productivity",
+      "category_name": {
+        "en": "Productivity, Meetings & Automation",
+        "zh": "效率、会议与自动化"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 8.33,
+      "official_price": {
+        "en": "Pro US$16.99/user/mo, or US$8.33/user/mo billed annually · Business US$30/user/mo",
+        "zh": "Pro 每用户 US$16.99/月，或按年付每用户 US$8.33/月 · Business 每用户 US$30/月"
+      },
+      "plans": [
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 16.99
+        },
+        {
+          "plan": "Pro (billed annually)",
+          "usd_per_month": 8.33
+        },
+        {
+          "plan": "Business (monthly)",
+          "usd_per_month": 30
+        }
+      ],
+      "price_checked": "2026-12-17",
+      "alternatives": [
+        {
+          "name": "Fireflies.ai",
+          "slug": "fireflies",
+          "free_plan": true
+        },
+        {
+          "name": "tl;dv",
+          "slug": "tldv",
+          "free_plan": true
+        },
+        {
+          "name": "Granola",
+          "slug": "granola",
+          "free_plan": true
+        },
+        {
+          "name": "Notion",
+          "slug": "notion",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/otter/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/otter/"
+    },
+    {
+      "tool": "Descript",
+      "slug": "descript",
+      "category": "video-audio",
+      "category_name": {
+        "en": "Video & Audio",
+        "zh": "视频与音频"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 16,
+      "official_price": {
+        "en": "Hobbyist US$24/person/mo, or US$16/person/mo billed annually · Creator US$35/person/mo",
+        "zh": "Hobbyist 每人 US$24/月，或按年付每人 US$16/月 · Creator 每人 US$35/月"
+      },
+      "plans": [
+        {
+          "plan": "Hobbyist (monthly)",
+          "usd_per_month": 24
+        },
+        {
+          "plan": "Hobbyist (billed annually)",
+          "usd_per_month": 16
+        },
+        {
+          "plan": "Creator (monthly)",
+          "usd_per_month": 35
+        }
+      ],
+      "price_checked": "2026-12-17",
+      "alternatives": [
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "free_plan": true
+        },
+        {
+          "name": "VEED",
+          "slug": "veed",
+          "free_plan": true
+        },
+        {
+          "name": "OpusClip",
+          "slug": "opusclip",
+          "free_plan": true
+        },
+        {
+          "name": "Adobe Podcast",
+          "slug": "adobe-podcast",
+          "free_plan": true
+        },
+        {
+          "name": "Runway",
+          "slug": "runway",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/descript/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/descript/"
+    },
+    {
+      "tool": "HeyGen",
+      "slug": "heygen",
+      "category": "video-audio",
+      "category_name": {
+        "en": "Video & Audio",
+        "zh": "视频与音频"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 24,
+      "official_price": {
+        "en": "Creator US$29/mo, or US$24/mo paid annually · Pro from US$49/mo",
+        "zh": "Creator US$29/月，或按年付 US$24/月 · Pro US$49/月起"
+      },
+      "plans": [
+        {
+          "plan": "Creator (monthly)",
+          "usd_per_month": 29
+        },
+        {
+          "plan": "Creator (paid annually)",
+          "usd_per_month": 24
+        },
+        {
+          "plan": "Pro (from, monthly)",
+          "usd_per_month": 49
+        }
+      ],
+      "price_checked": "2026-12-17",
+      "alternatives": [
+        {
+          "name": "Synthesia",
+          "slug": "synthesia",
+          "free_plan": true
+        },
+        {
+          "name": "VEED",
+          "slug": "veed",
+          "free_plan": true
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "free_plan": true
+        },
+        {
+          "name": "Descript",
+          "slug": "descript",
+          "free_plan": true
+        },
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/heygen/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/heygen/"
+    },
+    {
+      "tool": "CapCut",
+      "slug": "capcut",
+      "category": "video-audio",
+      "category_name": {
+        "en": "Video & Audio",
+        "zh": "视频与音频"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 15,
+      "official_price": {
+        "en": "Pro US$19.99/mo, or US$179.99/yr (≈US$15/mo) · Ultra US$79/mo",
+        "zh": "Pro US$19.99/月，或 US$179.99/年（约 US$15/月）· Ultra US$79/月"
+      },
+      "plans": [
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 19.99
+        },
+        {
+          "plan": "Pro (yearly)",
+          "usd_per_month": 15,
+          "usd_per_year": 179.99
+        },
+        {
+          "plan": "Ultra (monthly)",
+          "usd_per_month": 79
+        }
+      ],
+      "price_checked": "2026-12-18",
+      "alternatives": [
+        {
+          "name": "Descript",
+          "slug": "descript",
+          "free_plan": true
+        },
+        {
+          "name": "VEED",
+          "slug": "veed",
+          "free_plan": true
+        },
+        {
+          "name": "OpusClip",
+          "slug": "opusclip",
+          "free_plan": true
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "free_plan": true
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/capcut/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/capcut/"
+    },
+    {
+      "tool": "Notion",
+      "slug": "notion",
+      "category": "productivity",
+      "category_name": {
+        "en": "Productivity, Meetings & Automation",
+        "zh": "效率、会议与自动化"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 10,
+      "official_price": {
+        "en": "Plus US$10/seat/mo · Business US$20/seat/mo",
+        "zh": "Plus 每席位 US$10/月 · Business 每席位 US$20/月"
+      },
+      "plans": [
+        {
+          "plan": "Plus",
+          "usd_per_month": 10
+        },
+        {
+          "plan": "Business",
+          "usd_per_month": 20
+        }
+      ],
+      "price_checked": "2026-12-18",
+      "alternatives": [
+        {
+          "name": "WPS Office",
+          "slug": "wps",
+          "free_plan": true
+        },
+        {
+          "name": "Gamma",
+          "slug": "gamma",
+          "free_plan": true
+        },
+        {
+          "name": "Microsoft Copilot",
+          "slug": "microsoft-copilot",
+          "free_plan": true
+        },
+        {
+          "name": "Gemini Notebook (formerly NotebookLM)",
+          "slug": "notebooklm",
+          "free_plan": true
+        },
+        {
+          "name": "Otter.ai",
+          "slug": "otter",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/notion/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/notion/"
+    },
+    {
+      "tool": "QuillBot",
+      "slug": "quillbot",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 8.33,
+      "official_price": {
+        "en": "Premium US$19.95/mo, or US$8.33/mo billed US$99.95/yr (varies by region)",
+        "zh": "Premium US$19.95/月，或按年 US$8.33/月（每年 US$99.95；因地区而异）"
+      },
+      "plans": [
+        {
+          "plan": "Premium (monthly)",
+          "usd_per_month": 19.95
+        },
+        {
+          "plan": "Premium (yearly)",
+          "usd_per_month": 8.33,
+          "usd_per_year": 99.95
+        }
+      ],
+      "price_checked": "2026-12-18",
+      "alternatives": [
+        {
+          "name": "Grammarly",
+          "slug": "grammarly",
+          "free_plan": true
+        },
+        {
+          "name": "Wordtune",
+          "slug": "wordtune",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/quillbot/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/quillbot/"
+    },
+    {
+      "tool": "Suno",
+      "slug": "suno",
+      "category": "video-audio",
+      "category_name": {
+        "en": "Video & Audio",
+        "zh": "视频与音频"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 8,
+      "official_price": {
+        "en": "Pro US$10/mo, or US$8/mo billed yearly (US$96/yr) · Premier US$30/mo",
+        "zh": "Pro US$10/月，或按年 US$8/月（每年 US$96）· Premier US$30/月"
+      },
+      "plans": [
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 10
+        },
+        {
+          "plan": "Pro (yearly)",
+          "usd_per_month": 8,
+          "usd_per_year": 96
+        },
+        {
+          "plan": "Premier (monthly)",
+          "usd_per_month": 30
+        }
+      ],
+      "price_checked": "2026-12-11",
+      "alternatives": [
+        {
+          "name": "Stable Audio",
+          "slug": "stable-audio",
+          "free_plan": true
+        },
+        {
+          "name": "ACE Music",
+          "slug": "ace-music",
+          "free_plan": true
+        },
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs",
+          "free_plan": true
+        },
+        {
+          "name": "Fish Audio",
+          "slug": "fish-audio",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/suno/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/suno/"
+    },
+    {
+      "tool": "Zapier",
+      "slug": "zapier",
+      "category": "productivity",
+      "category_name": {
+        "en": "Productivity, Meetings & Automation",
+        "zh": "效率、会议与自动化"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 19.99,
+      "official_price": {
+        "en": "Professional from US$29.99/mo, or from US$19.99/mo billed annually (750 tasks) · Team from US$103.50/mo",
+        "zh": "Professional US$29.99/月起，或按年付 US$19.99/月起（750 个任务）· Team US$103.50/月起"
+      },
+      "plans": [
+        {
+          "plan": "Professional (from, monthly)",
+          "usd_per_month": 29.99
+        },
+        {
+          "plan": "Professional (from, billed annually)",
+          "usd_per_month": 19.99
+        },
+        {
+          "plan": "Team (from, monthly)",
+          "usd_per_month": 103.5
+        }
+      ],
+      "price_checked": "2026-12-19",
+      "alternatives": [
+        {
+          "name": "Make",
+          "slug": "make",
+          "free_plan": true
+        },
+        {
+          "name": "n8n",
+          "slug": "n8n",
+          "free_plan": true,
+          "open_source": true
+        },
+        {
+          "name": "Dify",
+          "slug": "dify",
+          "free_plan": true,
+          "open_source": true
+        },
+        {
+          "name": "Coze",
+          "slug": "coze",
+          "free_plan": true
+        },
+        {
+          "name": "Botpress",
+          "slug": "botpress",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/zapier/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/zapier/"
+    },
+    {
+      "tool": "Synthesia",
+      "slug": "synthesia",
+      "category": "video-audio",
+      "category_name": {
+        "en": "Video & Audio",
+        "zh": "视频与音频"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 18,
+      "official_price": {
+        "en": "Starter US$29/mo, or US$18/mo billed yearly (US$216/yr) · Pro US$89/mo (standard USD list; some countries pay less)",
+        "zh": "Starter US$29/月，或按年 US$18/月（每年 US$216）· Pro US$89/月（标准美元价目；部分国家更低）"
+      },
+      "plans": [
+        {
+          "plan": "Starter (monthly)",
+          "usd_per_month": 29
+        },
+        {
+          "plan": "Starter (yearly)",
+          "usd_per_month": 18,
+          "usd_per_year": 216
+        },
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 89
+        }
+      ],
+      "price_checked": "2026-12-18",
+      "alternatives": [
+        {
+          "name": "HeyGen",
+          "slug": "heygen",
+          "free_plan": true
+        },
+        {
+          "name": "VEED",
+          "slug": "veed",
+          "free_plan": true
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "free_plan": true
+        },
+        {
+          "name": "Descript",
+          "slug": "descript",
+          "free_plan": true
+        },
+        {
+          "name": "Runway",
+          "slug": "runway",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/synthesia/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/synthesia/"
+    },
+    {
+      "tool": "DeepL",
+      "slug": "deepl",
+      "category": "search-translation",
+      "category_name": {
+        "en": "AI Search & Translation",
+        "zh": "AI 搜索与翻译"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 8.74,
+      "official_price": {
+        "en": "Individual US$10.49/mo, or US$8.74/mo billed annually (US$104.88/yr) · Team US$34.49/user/mo",
+        "zh": "Individual US$10.49/月，或按年 US$8.74/月（每年 US$104.88）· Team 每用户 US$34.49/月"
+      },
+      "plans": [
+        {
+          "plan": "Individual (monthly)",
+          "usd_per_month": 10.49
+        },
+        {
+          "plan": "Individual (yearly)",
+          "usd_per_month": 8.74,
+          "usd_per_year": 104.88
+        },
+        {
+          "plan": "Team (monthly, per user)",
+          "usd_per_month": 34.49
+        }
+      ],
+      "price_checked": "2026-12-20",
+      "alternatives": [
+        {
+          "name": "Immersive Translate",
+          "slug": "immersive-translate",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/deepl/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/deepl/"
+    },
+    {
+      "tool": "DeepSeek",
+      "slug": "deepseek",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": null,
+      "official_price_usd": null,
+      "official_price": {
+        "en": "No monthly subscription: web/app chat is free; API is pay-as-you-go per token",
+        "zh": "没有月度订阅：网页版和 App 对话免费；API 按 token 用量计费"
+      },
+      "plans": [],
+      "price_checked": "2026-12-20",
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "Kimi",
+          "slug": "kimi",
+          "free_plan": true
+        },
+        {
+          "name": "Qwen",
+          "slug": "qwen",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/deepseek/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/deepseek/"
+    },
+    {
+      "tool": "Lovable",
+      "slug": "lovable",
+      "category": "coding",
+      "category_name": {
+        "en": "Coding & App Builders",
+        "zh": "编程与应用生成"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 21,
+      "official_price": {
+        "en": "Pro US$25/mo, or US$21/mo billed yearly (US$250/yr) · Business US$50/mo",
+        "zh": "Pro US$25/月，或按年 US$21/月（每年 US$250）· Business US$50/月"
+      },
+      "plans": [
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 25
+        },
+        {
+          "plan": "Pro (yearly)",
+          "usd_per_month": 21,
+          "usd_per_year": 250
+        },
+        {
+          "plan": "Business (monthly)",
+          "usd_per_month": 50
+        }
+      ],
+      "price_checked": "2026-12-20",
+      "alternatives": [
+        {
+          "name": "Bolt.new",
+          "slug": "bolt",
+          "free_plan": true
+        },
+        {
+          "name": "v0",
+          "slug": "v0",
+          "free_plan": true
+        },
+        {
+          "name": "Replit",
+          "slug": "replit",
+          "free_plan": true
+        },
+        {
+          "name": "Grok Build (Cursor)",
+          "slug": "cursor",
+          "free_plan": true
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code",
+          "free_plan": false
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/lovable/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/lovable/"
+    }
+  ]
+}
