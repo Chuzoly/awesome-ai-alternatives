@@ -2,7 +2,10 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[![Maintained by Chuzoly](https://img.shields.io/badge/maintained%20by-Chuzoly-6c5ce7)](https://chuzoly.com/en/alternatives/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Tools](https://img.shields.io/badge/paid%20tools-27-blue)](#contents) [![Data](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![27 Tools Covered](https://img.shields.io/badge/tools%20covered-27%20Tools%20Covered-6c5ce7)](#contents) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/en/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+
+[![Chuzoly AI Alternatives directory: find free and cheaper alternatives to 27 paid AI tools](assets/preview.svg)](https://chuzoly.com/en/alternatives/)
+
 
 A curated list of **free and cheaper alternatives to 27 popular paid AI tools**, including ChatGPT, Claude, Midjourney, Canva, Cursor, Suno, Zapier and more. Every alternative comes from the checked tool catalog of [Chuzoly](https://chuzoly.com/en/), and the prices below are official prices verified on the vendors' pricing pages (October–December 2026). For interactive side-by-side comparisons, free-plan details and a monthly cost calculator, open the matching page on [Chuzoly AI Alternatives](https://chuzoly.com/en/alternatives/).
 

@@ -2,7 +2,10 @@
 
 [English](README.md) | **简体中文**
 
-[![Maintained by Chuzoly](https://img.shields.io/badge/maintained%20by-Chuzoly-6c5ce7)](https://chuzoly.com/alternatives/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Tools](https://img.shields.io/badge/paid%20tools-27-blue)](#目录) [![Data](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![已收录 27 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-27%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+
+[![Chuzoly AI 替代品目录：查找 27 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
+
 
 这是一份**27 款热门付费 AI 工具的免费与平价替代清单**，涵盖 ChatGPT、Claude、Midjourney、Canva、Cursor、Suno、Zapier 等。所有替代品都来自 [Chuzoly](https://chuzoly.com/) 核对过的工具库，下面的价格均为在厂商官网价格页核实过的官方价格（2026 年 10–12 月）。想看交互式并排对比、免费版详情和每月费用计算器，请打开 [Chuzoly AI 替代品](https://chuzoly.com/alternatives/) 上对应的页面。
 
