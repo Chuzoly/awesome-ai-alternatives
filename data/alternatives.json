@@ -2,9 +2,9 @@
   "name": "Awesome AI Alternatives",
   "maintained_by": "Chuzoly",
   "source": "https://chuzoly.com/en/alternatives/",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "price_note": "Official prices verified on vendor pricing pages, Oct–Dec 2026. Tools billed in MYR show official Malaysia prices. Always confirm on the vendor site before paying.",
-  "count": 27,
+  "count": 30,
   "categories": [
     {
       "id": "chat-writing",
@@ -1596,6 +1596,177 @@
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/lovable/",
       "chuzoly_url_zh": "https://chuzoly.com/alternatives/lovable/"
+    },
+    {
+      "tool": "Replit",
+      "slug": "replit",
+      "category": "coding",
+      "category_name": {
+        "en": "Coding & App Builders",
+        "zh": "编程与应用生成"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 18,
+      "official_price": {
+        "en": "Core US$20/mo, or US$18/mo billed yearly (US$216/yr) · Pro US$100/mo, or US$90/mo billed yearly (US$1,080/yr)",
+        "zh": "Core US$20/月，或按年 US$18/月（每年 US$216）· Pro US$100/月，或按年 US$90/月（每年 US$1,080）"
+      },
+      "plans": [
+        {
+          "plan": "Core (monthly)",
+          "usd_per_month": 20
+        },
+        {
+          "plan": "Core (yearly)",
+          "usd_per_month": 18,
+          "usd_per_year": 216
+        },
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 100
+        },
+        {
+          "plan": "Pro (yearly)",
+          "usd_per_month": 90,
+          "usd_per_year": 1080
+        }
+      ],
+      "price_checked": "2026-12-24",
+      "alternatives": [
+        {
+          "name": "Lovable",
+          "slug": "lovable",
+          "free_plan": true
+        },
+        {
+          "name": "Bolt.new",
+          "slug": "bolt",
+          "free_plan": true
+        },
+        {
+          "name": "v0",
+          "slug": "v0",
+          "free_plan": true
+        },
+        {
+          "name": "Grok Build (Cursor)",
+          "slug": "cursor",
+          "free_plan": true
+        },
+        {
+          "name": "GitHub Copilot",
+          "slug": "github-copilot",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/replit/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/replit/"
+    },
+    {
+      "tool": "n8n",
+      "slug": "n8n",
+      "category": "productivity",
+      "category_name": {
+        "en": "Productivity, Meetings & Automation",
+        "zh": "效率、会议与自动化"
+      },
+      "official_price_currency": null,
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Community Edition is free to self-host; n8n Cloud plans are billed in EUR (Starter 20€/mo, Pro 50€/mo billed annually)",
+        "zh": "社区版可免费自托管；n8n Cloud 按欧元计费（Starter 20€/月、Pro 50€/月，按年付）"
+      },
+      "plans": [],
+      "price_checked": "2026-12-24",
+      "alternatives": [
+        {
+          "name": "Make",
+          "slug": "make",
+          "free_plan": true
+        },
+        {
+          "name": "Zapier",
+          "slug": "zapier",
+          "free_plan": true
+        },
+        {
+          "name": "Dify",
+          "slug": "dify",
+          "free_plan": true,
+          "open_source": true
+        },
+        {
+          "name": "Coze",
+          "slug": "coze",
+          "free_plan": true
+        },
+        {
+          "name": "Botpress",
+          "slug": "botpress",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/n8n/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/n8n/"
+    },
+    {
+      "tool": "Leonardo.Ai",
+      "slug": "leonardo",
+      "category": "image-design",
+      "category_name": {
+        "en": "Image & Design",
+        "zh": "图片与设计"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 12,
+      "official_price": {
+        "en": "Essential US$12/mo · Premium US$30/mo · Ultimate US$60/mo (billed monthly, excl. tax)",
+        "zh": "Essential US$12/月 · Premium US$30/月 · Ultimate US$60/月（按月付，不含税）"
+      },
+      "plans": [
+        {
+          "plan": "Essential (monthly)",
+          "usd_per_month": 12
+        },
+        {
+          "plan": "Premium (monthly)",
+          "usd_per_month": 30
+        },
+        {
+          "plan": "Ultimate (monthly)",
+          "usd_per_month": 60
+        }
+      ],
+      "price_checked": "2026-12-24",
+      "alternatives": [
+        {
+          "name": "Midjourney",
+          "slug": "midjourney",
+          "free_plan": false
+        },
+        {
+          "name": "Ideogram",
+          "slug": "ideogram",
+          "free_plan": true
+        },
+        {
+          "name": "Adobe Firefly",
+          "slug": "adobe-firefly",
+          "free_plan": true
+        },
+        {
+          "name": "Krea",
+          "slug": "krea",
+          "free_plan": true
+        },
+        {
+          "name": "Recraft",
+          "slug": "recraft",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/leonardo/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/leonardo/"
     }
   ]
 }

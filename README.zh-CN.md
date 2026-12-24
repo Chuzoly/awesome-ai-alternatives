@@ -2,9 +2,9 @@
 
 [English](README.md) | **简体中文**
 
-[![已收录 27 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-27%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![已收录 30 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-30%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
 
-[![Chuzoly AI 替代品目录：查找 27 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
+[![Chuzoly AI 替代品目录：查找 30 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
 
 
 这是一份**27 款热门付费 AI 工具的免费与平价替代清单**，涵盖 ChatGPT、Claude、Midjourney、Canva、Cursor、Suno、Zapier 等。所有替代品都来自 [Chuzoly](https://chuzoly.com/) 核对过的工具库，下面的价格均为在厂商官网价格页核实过的官方价格（2026 年 10–12 月）。想看交互式并排对比、免费版详情和每月费用计算器，请打开 [Chuzoly AI 替代品](https://chuzoly.com/alternatives/) 上对应的页面。
@@ -13,10 +13,10 @@
 
 - [AI 对话与写作](#ai-对话与写作) (6)
 - [AI 搜索与翻译](#ai-搜索与翻译) (2)
-- [图片与设计](#图片与设计) (4)
+- [图片与设计](#图片与设计) (5)
 - [视频与音频](#视频与音频) (7)
-- [编程与应用生成](#编程与应用生成) (3)
-- [效率、会议与自动化](#效率会议与自动化) (5)
+- [编程与应用生成](#编程与应用生成) (4)
+- [效率、会议与自动化](#效率会议与自动化) (6)
 - [Chuzoly 更多内容](#chuzoly-更多内容)
 - [参与贡献](#参与贡献)
 
@@ -46,6 +46,7 @@
 | --- | --- | --- | --- |
 | **Midjourney** | Basic US$10/月，或按年 US$8/月（每年 US$96）· Standard US$30/月 | Adobe Firefly · Leonardo.Ai · Ideogram · Krea · Recraft | [查看对比 →](https://chuzoly.com/alternatives/midjourney/) |
 | **Adobe Firefly** | Standard RM47.96/月（含 SST）· Pro RM95.98/月（马来西亚价格） | Midjourney（无免费版） · Ideogram · Leonardo.Ai · Krea · Microsoft Designer | [查看对比 →](https://chuzoly.com/alternatives/adobe-firefly/) |
+| **Leonardo.Ai** | Essential US$12/月 · Premium US$30/月 · Ultimate US$60/月（按月付，不含税） | Midjourney（无免费版） · Ideogram · Adobe Firefly · Krea · Recraft | [查看对比 →](https://chuzoly.com/alternatives/leonardo/) |
 | **Canva** | Pro RM250/年（1 人）· Business RM420/年/人（马来西亚价格） | Adobe Express · Microsoft Designer · Kittl · Gamma · Recraft | [查看对比 →](https://chuzoly.com/alternatives/canva/) |
 | **Adobe Express** | Premium RM47.96/月（马来西亚价格） | Canva · Microsoft Designer · CapCut · Kittl · Recraft | [查看对比 →](https://chuzoly.com/alternatives/adobe-express/) |
 
@@ -68,6 +69,7 @@
 | **Grok Build (Cursor)** | Grok Plus US$8/月（含 Grok Build；不含税）· Grok Premium US$30/月 | GitHub Copilot · OpenAI Codex · Trae · Cline · Aider | [查看对比 →](https://chuzoly.com/alternatives/cursor/) |
 | **GitHub Copilot** | Pro 每用户 US$10/月 · Pro+ 每用户 US$39/月 | Grok Build (Cursor) · OpenAI Codex · Trae · Cline · Aider | [查看对比 →](https://chuzoly.com/alternatives/github-copilot/) |
 | **Lovable** | Pro US$25/月，或按年 US$21/月（每年 US$250）· Business US$50/月 | Bolt.new · v0 · Replit · Grok Build (Cursor) · Claude Code（无免费版） | [查看对比 →](https://chuzoly.com/alternatives/lovable/) |
+| **Replit** | Core US$20/月，或按年 US$18/月（每年 US$216）· Pro US$100/月，或按年 US$90/月（每年 US$1,080） | Lovable · Bolt.new · v0 · Grok Build (Cursor) · GitHub Copilot | [查看对比 →](https://chuzoly.com/alternatives/replit/) |
 
 ## 效率、会议与自动化
 
@@ -78,6 +80,7 @@
 | **Gamma** | Plus 按年付 US$9/月（每年 US$108）· Pro 按年付 US$18/月（每年 US$216） | Canva · Microsoft Copilot · Napkin AI · Beautiful.ai（仅免费试用） · WPS Office | [查看对比 →](https://chuzoly.com/alternatives/gamma/) |
 | **Otter.ai** | Pro 每用户 US$16.99/月，或按年付每用户 US$8.33/月 · Business 每用户 US$30/月 | Fireflies.ai · tl;dv · Granola · Notion | [查看对比 →](https://chuzoly.com/alternatives/otter/) |
 | **Zapier** | Professional US$29.99/月起，或按年付 US$19.99/月起（750 个任务）· Team US$103.50/月起 | Make · n8n · Dify · Coze（扣子国际版） · Botpress | [查看对比 →](https://chuzoly.com/alternatives/zapier/) |
+| **n8n** | 社区版可免费自托管；n8n Cloud 按欧元计费（Starter 20€/月、Pro 50€/月，按年付） | Make · Zapier · Dify · Coze（扣子国际版） · Botpress | [查看对比 →](https://chuzoly.com/alternatives/n8n/) |
 
 ## Chuzoly 更多内容
 
