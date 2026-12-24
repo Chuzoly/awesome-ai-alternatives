@@ -87,6 +87,7 @@ A curated list of **free and cheaper alternatives to 27 popular paid AI tools**,
 - [Chuzoly](https://chuzoly.com/en/): find the right AI tool for your task
 - [AI Alternatives Hub](https://chuzoly.com/en/alternatives/): all alternatives guides with filters for free plans and cheaper options
 - [AI Tool Comparisons](https://chuzoly.com/en/compare/): head-to-head comparisons
+- [AI Rankings](https://chuzoly.com/en/rankings/): top 3 AI tools in 6 categories, ranked by public benchmarks, plus best free / value picks
 - [Malaysia AI Pricing & Monthly Cost Calculator](https://chuzoly.com/en/malaysia-ai-pricing/): verified AI plan prices and an RM monthly cost calculator
 - [Submit a Tool](https://chuzoly.com/en/submit/): suggest an AI tool
 - Structured data for this list: [data/alternatives.json](data/alternatives.json)

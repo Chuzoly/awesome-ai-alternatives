@@ -87,6 +87,7 @@
 - [Chuzoly](https://chuzoly.com/)：按需求找到合适的 AI 工具
 - [AI 替代品汇总](https://chuzoly.com/alternatives/)：全部替代品指南，可按免费版、更便宜等条件筛选
 - [AI 工具对比](https://chuzoly.com/compare/)：两两对比
+- [AI 排行榜](https://chuzoly.com/rankings/)：6 大赛道 AI 前三名（公开基准排名）与免费 / 性价比首选
 - [马来西亚 AI 价格与每月费用计算器](https://chuzoly.com/malaysia-ai-pricing/)：已核实的 AI 方案价格和 RM 每月费用计算
 - [提交工具](https://chuzoly.com/submit/)：推荐一款 AI 工具
 - 本清单的结构化数据：[data/alternatives.json](data/alternatives.json)
