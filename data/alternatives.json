@@ -4,7 +4,7 @@
   "source": "https://chuzoly.com/en/alternatives/",
   "updated_at": "2026-12-24",
   "price_note": "Official prices verified on vendor pricing pages, Oct–Dec 2026. Tools billed in MYR show official Malaysia prices. Always confirm on the vendor site before paying.",
-  "count": 30,
+  "count": 33,
   "categories": [
     {
       "id": "chat-writing",
@@ -1767,6 +1767,194 @@
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/leonardo/",
       "chuzoly_url_zh": "https://chuzoly.com/alternatives/leonardo/"
+    },
+    {
+      "tool": "Gemini Notebook（原 NotebookLM）",
+      "slug": "notebooklm",
+      "category": "search-translation",
+      "category_name": {
+        "en": "AI Search & Translation",
+        "zh": "AI 搜索与翻译"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 4.99,
+      "official_price": {
+        "en": "Free standard plan · higher limits with Google AI Plus US$4.99/mo, Google AI Pro US$19.99/mo, Google AI Ultra from US$99.99/mo",
+        "zh": "标准版免费 · 更高用量需 Google AI Plus US$4.99/月、Google AI Pro US$19.99/月、Google AI Ultra US$99.99/月起"
+      },
+      "plans": [
+        {
+          "plan": "Google AI Plus (monthly)",
+          "usd_per_month": 4.99
+        },
+        {
+          "plan": "Google AI Pro (monthly)",
+          "usd_per_month": 19.99
+        },
+        {
+          "plan": "Google AI Ultra 5x (from, monthly)",
+          "usd_per_month": 99.99
+        }
+      ],
+      "price_checked": "2026-12-25",
+      "alternatives": [
+        {
+          "name": "Perplexity",
+          "slug": "perplexity",
+          "free_plan": true
+        },
+        {
+          "name": "Elicit",
+          "slug": "elicit",
+          "free_plan": true
+        },
+        {
+          "name": "Consensus",
+          "slug": "consensus",
+          "free_plan": true
+        },
+        {
+          "name": "SciSpace",
+          "slug": "scispace",
+          "free_plan": false
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/notebooklm/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/notebooklm/"
+    },
+    {
+      "tool": "Grok (xAI)",
+      "slug": "grok",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 8,
+      "official_price": {
+        "en": "Plus US$8/mo · Premium US$30/mo · Super US$100/mo · Ultra US$200/mo (excl. taxes)",
+        "zh": "Plus US$8/月 · Premium US$30/月 · Super US$100/月 · Ultra US$200/月（不含税）"
+      },
+      "plans": [
+        {
+          "plan": "Plus (monthly)",
+          "usd_per_month": 8
+        },
+        {
+          "plan": "Premium (monthly)",
+          "usd_per_month": 30
+        },
+        {
+          "plan": "Super (monthly)",
+          "usd_per_month": 100
+        },
+        {
+          "plan": "Ultra (monthly)",
+          "usd_per_month": 200
+        }
+      ],
+      "price_checked": "2026-12-25",
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        },
+        {
+          "name": "Perplexity",
+          "slug": "perplexity",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/grok/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/grok/"
+    },
+    {
+      "tool": "Claude Code",
+      "slug": "claude-code",
+      "category": "coding",
+      "category_name": {
+        "en": "Coding & App Builders",
+        "zh": "编程与应用生成"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 17,
+      "official_price": {
+        "en": "Included from Claude Pro: US$20/mo, or US$17/mo billed annually (US$200/yr) · Max US$100/mo · Ultra US$200/mo",
+        "zh": "从 Claude Pro 起包含：US$20/月，或按年 US$17/月（每年 US$200）· Max US$100/月 · Ultra US$200/月"
+      },
+      "plans": [
+        {
+          "plan": "Claude Pro (monthly)",
+          "usd_per_month": 20
+        },
+        {
+          "plan": "Claude Pro (yearly)",
+          "usd_per_month": 17,
+          "usd_per_year": 200
+        },
+        {
+          "plan": "Claude Max (monthly)",
+          "usd_per_month": 100
+        },
+        {
+          "plan": "Claude Ultra (monthly)",
+          "usd_per_month": 200
+        }
+      ],
+      "price_checked": "2026-12-25",
+      "alternatives": [
+        {
+          "name": "OpenAI Codex",
+          "slug": "codex",
+          "free_plan": true
+        },
+        {
+          "name": "Grok Build (Cursor)",
+          "slug": "cursor",
+          "free_plan": true
+        },
+        {
+          "name": "GitHub Copilot",
+          "slug": "github-copilot",
+          "free_plan": true
+        },
+        {
+          "name": "Cline",
+          "slug": "cline",
+          "free_plan": true,
+          "open_source": true
+        },
+        {
+          "name": "Aider",
+          "slug": "aider",
+          "free_plan": true,
+          "open_source": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/claude-code/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/claude-code/"
     }
   ]
 }

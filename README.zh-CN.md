@@ -2,20 +2,20 @@
 
 [English](README.md) | **简体中文**
 
-[![已收录 30 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-30%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![已收录 33 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-33%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
 
-[![Chuzoly AI 替代品目录：查找 30 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
+[![Chuzoly AI 替代品目录：查找 33 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
 
 
 这是一份**27 款热门付费 AI 工具的免费与平价替代清单**，涵盖 ChatGPT、Claude、Midjourney、Canva、Cursor、Suno、Zapier 等。所有替代品都来自 [Chuzoly](https://chuzoly.com/) 核对过的工具库，下面的价格均为在厂商官网价格页核实过的官方价格（2026 年 10–12 月）。想看交互式并排对比、免费版详情和每月费用计算器，请打开 [Chuzoly AI 替代品](https://chuzoly.com/alternatives/) 上对应的页面。
 
 ## 目录
 
-- [AI 对话与写作](#ai-对话与写作) (6)
-- [AI 搜索与翻译](#ai-搜索与翻译) (2)
+- [AI 对话与写作](#ai-对话与写作) (7)
+- [AI 搜索与翻译](#ai-搜索与翻译) (3)
 - [图片与设计](#图片与设计) (5)
 - [视频与音频](#视频与音频) (7)
-- [编程与应用生成](#编程与应用生成) (4)
+- [编程与应用生成](#编程与应用生成) (5)
 - [效率、会议与自动化](#效率会议与自动化) (6)
 - [Chuzoly 更多内容](#chuzoly-更多内容)
 - [参与贡献](#参与贡献)
@@ -29,6 +29,7 @@
 | **ChatGPT** | Go US$8/月 · Plus US$20/月 · Pro US$100/月起 | Google Gemini · Claude · Perplexity · Microsoft Copilot · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/chatgpt/) |
 | **Claude** | Pro 按月 US$20/月，或按年 US$17/月（每年 US$200）· Max US$100/月 | ChatGPT · Google Gemini · DeepSeek · Kimi · Perplexity | [查看对比 →](https://chuzoly.com/alternatives/claude/) |
 | **Google Gemini** | Google AI Plus RM23.99/月 · AI Pro RM97.99/月 · AI Ultra RM429.99/月起（马来西亚价格） | ChatGPT · Claude · Microsoft Copilot · Perplexity · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/gemini/) |
+| **Grok (xAI)** | Plus US$8/月 · Premium US$30/月 · Super US$100/月 · Ultra US$200/月（不含税） | ChatGPT · Google Gemini · Claude · DeepSeek · Perplexity | [查看对比 →](https://chuzoly.com/alternatives/grok/) |
 | **DeepSeek** | 没有月度订阅：网页版和 App 对话免费；API 按 token 用量计费 | ChatGPT · Google Gemini · Claude · Kimi · 通义千问 Qwen | [查看对比 →](https://chuzoly.com/alternatives/deepseek/) |
 | **Grammarly** | Pro 每成员按月 US$30/月，或按年付 US$12/月 | QuillBot · Wordtune · ChatGPT · Google Gemini · Claude | [查看对比 →](https://chuzoly.com/alternatives/grammarly/) |
 | **QuillBot** | Premium US$19.95/月，或按年 US$8.33/月（每年 US$99.95；因地区而异） | Grammarly · Wordtune · ChatGPT · Claude · Google Gemini | [查看对比 →](https://chuzoly.com/alternatives/quillbot/) |
@@ -38,6 +39,7 @@
 | 付费工具 | 官方价格（已核实） | 免费与平价替代品 | 完整对比 |
 | --- | --- | --- | --- |
 | **Perplexity** | Pro 按年付 US$17/月 · Max 按年付 US$167/月 | ChatGPT · Google Gemini · Claude · Gemini Notebook（原 NotebookLM） · Consensus | [查看对比 →](https://chuzoly.com/alternatives/perplexity/) |
+| **Gemini Notebook（原 NotebookLM）** | 标准版免费 · 更高用量需 Google AI Plus US$4.99/月、Google AI Pro US$19.99/月、Google AI Ultra US$99.99/月起 | Perplexity · Elicit · Consensus · SciSpace（无免费版） · Google Gemini | [查看对比 →](https://chuzoly.com/alternatives/notebooklm/) |
 | **DeepL** | Individual US$10.49/月，或按年 US$8.74/月（每年 US$104.88）· Team 每用户 US$34.49/月 | 沉浸式翻译 Immersive Translate · ChatGPT · Google Gemini · Claude · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/deepl/) |
 
 ## 图片与设计
@@ -68,6 +70,7 @@
 | --- | --- | --- | --- |
 | **Grok Build (Cursor)** | Grok Plus US$8/月（含 Grok Build；不含税）· Grok Premium US$30/月 | GitHub Copilot · OpenAI Codex · Trae · Cline · Aider | [查看对比 →](https://chuzoly.com/alternatives/cursor/) |
 | **GitHub Copilot** | Pro 每用户 US$10/月 · Pro+ 每用户 US$39/月 | Grok Build (Cursor) · OpenAI Codex · Trae · Cline · Aider | [查看对比 →](https://chuzoly.com/alternatives/github-copilot/) |
+| **Claude Code** | 从 Claude Pro 起包含：US$20/月，或按年 US$17/月（每年 US$200）· Max US$100/月 · Ultra US$200/月 | OpenAI Codex · Grok Build (Cursor) · GitHub Copilot · Cline · Aider | [查看对比 →](https://chuzoly.com/alternatives/claude-code/) |
 | **Lovable** | Pro US$25/月，或按年 US$21/月（每年 US$250）· Business US$50/月 | Bolt.new · v0 · Replit · Grok Build (Cursor) · Claude Code（无免费版） | [查看对比 →](https://chuzoly.com/alternatives/lovable/) |
 | **Replit** | Core US$20/月，或按年 US$18/月（每年 US$216）· Pro US$100/月，或按年 US$90/月（每年 US$1,080） | Lovable · Bolt.new · v0 · Grok Build (Cursor) · GitHub Copilot | [查看对比 →](https://chuzoly.com/alternatives/replit/) |
 

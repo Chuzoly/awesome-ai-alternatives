@@ -2,20 +2,20 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[![30 Tools Covered](https://img.shields.io/badge/tools%20covered-30%20Tools%20Covered-6c5ce7)](#contents) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/en/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![33 Tools Covered](https://img.shields.io/badge/tools%20covered-33%20Tools%20Covered-6c5ce7)](#contents) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/en/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
 
-[![Chuzoly AI Alternatives directory: find free and cheaper alternatives to 30 paid AI tools](assets/preview.svg)](https://chuzoly.com/en/alternatives/)
+[![Chuzoly AI Alternatives directory: find free and cheaper alternatives to 33 paid AI tools](assets/preview.svg)](https://chuzoly.com/en/alternatives/)
 
 
 A curated list of **free and cheaper alternatives to 27 popular paid AI tools**, including ChatGPT, Claude, Midjourney, Canva, Cursor, Suno, Zapier and more. Every alternative comes from the checked tool catalog of [Chuzoly](https://chuzoly.com/en/), and the prices below are official prices verified on the vendors' pricing pages (October–December 2026). For interactive side-by-side comparisons, free-plan details and a monthly cost calculator, open the matching page on [Chuzoly AI Alternatives](https://chuzoly.com/en/alternatives/).
 
 ## Contents
 
-- [AI Chat & Writing](#ai-chat--writing) (6)
-- [AI Search & Translation](#ai-search--translation) (2)
+- [AI Chat & Writing](#ai-chat--writing) (7)
+- [AI Search & Translation](#ai-search--translation) (3)
 - [Image & Design](#image--design) (5)
 - [Video & Audio](#video--audio) (7)
-- [Coding & App Builders](#coding--app-builders) (4)
+- [Coding & App Builders](#coding--app-builders) (5)
 - [Productivity, Meetings & Automation](#productivity-meetings--automation) (6)
 - [More from Chuzoly](#more-from-chuzoly)
 - [Contributing](#contributing)
@@ -29,6 +29,7 @@ A curated list of **free and cheaper alternatives to 27 popular paid AI tools**,
 | **ChatGPT** | Go US$8/mo · Plus US$20/mo · Pro from US$100/mo | Google Gemini · Claude · Perplexity · Microsoft Copilot · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/chatgpt/) |
 | **Claude** | Pro US$20/mo monthly, or US$17/mo billed yearly (US$200/yr) · Max US$100/mo | ChatGPT · Google Gemini · DeepSeek · Kimi · Perplexity | [Compare →](https://chuzoly.com/en/alternatives/claude/) |
 | **Google Gemini** | Google AI Plus RM23.99/mo · AI Pro RM97.99/mo · AI Ultra from RM429.99/mo (Malaysia prices) | ChatGPT · Claude · Microsoft Copilot · Perplexity · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/gemini/) |
+| **Grok (xAI)** | Plus US$8/mo · Premium US$30/mo · Super US$100/mo · Ultra US$200/mo (excl. taxes) | ChatGPT · Google Gemini · Claude · DeepSeek · Perplexity | [Compare →](https://chuzoly.com/en/alternatives/grok/) |
 | **DeepSeek** | No monthly subscription: web/app chat is free; API is pay-as-you-go per token | ChatGPT · Google Gemini · Claude · Kimi · Qwen | [Compare →](https://chuzoly.com/en/alternatives/deepseek/) |
 | **Grammarly** | Pro US$30/member/mo monthly, or US$12/member/mo billed annually | QuillBot · Wordtune · ChatGPT · Google Gemini · Claude | [Compare →](https://chuzoly.com/en/alternatives/grammarly/) |
 | **QuillBot** | Premium US$19.95/mo, or US$8.33/mo billed US$99.95/yr (varies by region) | Grammarly · Wordtune · ChatGPT · Claude · Google Gemini | [Compare →](https://chuzoly.com/en/alternatives/quillbot/) |
@@ -38,6 +39,7 @@ A curated list of **free and cheaper alternatives to 27 popular paid AI tools**,
 | Paid tool | Official price (verified) | Free & cheaper alternatives | Full comparison |
 | --- | --- | --- | --- |
 | **Perplexity** | Pro US$17/mo billed yearly · Max US$167/mo billed yearly | ChatGPT · Google Gemini · Claude · Gemini Notebook (formerly NotebookLM) · Consensus | [Compare →](https://chuzoly.com/en/alternatives/perplexity/) |
+| **Gemini Notebook (formerly NotebookLM)** | Free standard plan · higher limits with Google AI Plus US$4.99/mo, Google AI Pro US$19.99/mo, Google AI Ultra from US$99.99/mo | Perplexity · Elicit · Consensus · SciSpace (no free plan) · Google Gemini | [Compare →](https://chuzoly.com/en/alternatives/notebooklm/) |
 | **DeepL** | Individual US$10.49/mo, or US$8.74/mo billed annually (US$104.88/yr) · Team US$34.49/user/mo | Immersive Translate · ChatGPT · Google Gemini · Claude · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/deepl/) |
 
 ## Image & Design
@@ -68,6 +70,7 @@ A curated list of **free and cheaper alternatives to 27 popular paid AI tools**,
 | --- | --- | --- | --- |
 | **Grok Build (Cursor)** | Grok Plus US$8/mo (includes Grok Build; excl. taxes) · Grok Premium US$30/mo | GitHub Copilot · OpenAI Codex · Trae · Cline · Aider | [Compare →](https://chuzoly.com/en/alternatives/cursor/) |
 | **GitHub Copilot** | Pro US$10/user/mo · Pro+ US$39/user/mo | Grok Build (Cursor) · OpenAI Codex · Trae · Cline · Aider | [Compare →](https://chuzoly.com/en/alternatives/github-copilot/) |
+| **Claude Code** | Included from Claude Pro: US$20/mo, or US$17/mo billed annually (US$200/yr) · Max US$100/mo · Ultra US$200/mo | OpenAI Codex · Grok Build (Cursor) · GitHub Copilot · Cline · Aider | [Compare →](https://chuzoly.com/en/alternatives/claude-code/) |
 | **Lovable** | Pro US$25/mo, or US$21/mo billed yearly (US$250/yr) · Business US$50/mo | Bolt.new · v0 · Replit · Grok Build (Cursor) · Claude Code (no free plan) | [Compare →](https://chuzoly.com/en/alternatives/lovable/) |
 | **Replit** | Core US$20/mo, or US$18/mo billed yearly (US$216/yr) · Pro US$100/mo, or US$90/mo billed yearly (US$1,080/yr) | Lovable · Bolt.new · v0 · Grok Build (Cursor) · GitHub Copilot | [Compare →](https://chuzoly.com/en/alternatives/replit/) |
 
