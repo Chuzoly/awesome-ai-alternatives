@@ -2,16 +2,16 @@
 
 [English](README.md) | **简体中文**
 
-[![已收录 33 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-33%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![已收录 36 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-36%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
 
-[![Chuzoly AI 替代品目录：查找 33 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
+[![Chuzoly AI 替代品目录：查找 36 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
 
 
 这是一份**27 款热门付费 AI 工具的免费与平价替代清单**，涵盖 ChatGPT、Claude、Midjourney、Canva、Cursor、Suno、Zapier 等。所有替代品都来自 [Chuzoly](https://chuzoly.com/) 核对过的工具库，下面的价格均为在厂商官网价格页核实过的官方价格（2026 年 10–12 月）。想看交互式并排对比、免费版详情和每月费用计算器，请打开 [Chuzoly AI 替代品](https://chuzoly.com/alternatives/) 上对应的页面。
 
 ## 目录
 
-- [AI 对话与写作](#ai-对话与写作) (7)
+- [AI 对话与写作](#ai-对话与写作) (10)
 - [AI 搜索与翻译](#ai-搜索与翻译) (3)
 - [图片与设计](#图片与设计) (5)
 - [视频与音频](#视频与音频) (7)
@@ -31,6 +31,9 @@
 | **Google Gemini** | Google AI Plus RM23.99/月 · AI Pro RM97.99/月 · AI Ultra RM429.99/月起（马来西亚价格） | ChatGPT · Claude · Microsoft Copilot · Perplexity · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/gemini/) |
 | **Grok (xAI)** | Plus US$8/月 · Premium US$30/月 · Super US$100/月 · Ultra US$200/月（不含税） | ChatGPT · Google Gemini · Claude · DeepSeek · Perplexity | [查看对比 →](https://chuzoly.com/alternatives/grok/) |
 | **DeepSeek** | 没有月度订阅：网页版和 App 对话免费；API 按 token 用量计费 | ChatGPT · Google Gemini · Claude · Kimi · 通义千问 Qwen | [查看对比 →](https://chuzoly.com/alternatives/deepseek/) |
+| **通义千问 Qwen** | 有免费版；付费方案价格以官网为准（Chuzoly 尚未核实） | DeepSeek · Kimi · ChatGPT · Google Gemini · Claude | [查看对比 →](https://chuzoly.com/alternatives/qwen/) |
+| **Meta AI** | 所有人都可以免费使用（据 Meta 官网） | ChatGPT · Google Gemini · Claude · Grok (xAI) · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/meta-ai/) |
+| **Kimi** | 免费版 US$0 · Plus US$19/月 · Pro US$39/月 · Max US$99/月 · Ultra US$199/月（按月付） | DeepSeek · 通义千问 Qwen · ChatGPT · Claude · Google Gemini | [查看对比 →](https://chuzoly.com/alternatives/kimi/) |
 | **Grammarly** | Pro 每成员按月 US$30/月，或按年付 US$12/月 | QuillBot · Wordtune · ChatGPT · Google Gemini · Claude | [查看对比 →](https://chuzoly.com/alternatives/grammarly/) |
 | **QuillBot** | Premium US$19.95/月，或按年 US$8.33/月（每年 US$99.95；因地区而异） | Grammarly · Wordtune · ChatGPT · Claude · Google Gemini | [查看对比 →](https://chuzoly.com/alternatives/quillbot/) |
 

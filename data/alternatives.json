@@ -4,7 +4,7 @@
   "source": "https://chuzoly.com/en/alternatives/",
   "updated_at": "2026-12-24",
   "price_note": "Official prices verified on vendor pricing pages, Oct–Dec 2026. Tools billed in MYR show official Malaysia prices. Always confirm on the vendor site before paying.",
-  "count": 33,
+  "count": 36,
   "categories": [
     {
       "id": "chat-writing",
@@ -1955,6 +1955,161 @@
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/claude-code/",
       "chuzoly_url_zh": "https://chuzoly.com/alternatives/claude-code/"
+    },
+    {
+      "tool": "通义千问 Qwen",
+      "slug": "qwen",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": null,
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Free plan; paid-plan prices: see the official pricing page (not verified by Chuzoly)",
+        "zh": "有免费版；付费方案价格以官网为准（Chuzoly 尚未核实）"
+      },
+      "plans": [],
+      "price_checked": "2026-12-26",
+      "alternatives": [
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        },
+        {
+          "name": "Kimi",
+          "slug": "kimi",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/qwen/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/qwen/"
+    },
+    {
+      "tool": "Meta AI",
+      "slug": "meta-ai",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": null,
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Free to use for everyone (per Meta)",
+        "zh": "所有人都可以免费使用（据 Meta 官网）"
+      },
+      "plans": [],
+      "price_checked": "2026-12-26",
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "Grok (xAI)",
+          "slug": "grok",
+          "free_plan": true
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/meta-ai/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/meta-ai/"
+    },
+    {
+      "tool": "Kimi",
+      "slug": "kimi",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 19,
+      "official_price": {
+        "en": "Free US$0 · Plus US$19/mo · Pro US$39/mo · Max US$99/mo · Ultra US$199/mo (billed monthly)",
+        "zh": "免费版 US$0 · Plus US$19/月 · Pro US$39/月 · Max US$99/月 · Ultra US$199/月（按月付）"
+      },
+      "plans": [
+        {
+          "plan": "Plus (monthly)",
+          "usd_per_month": 19
+        },
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 39
+        },
+        {
+          "plan": "Max (monthly)",
+          "usd_per_month": 99
+        },
+        {
+          "plan": "Ultra (monthly)",
+          "usd_per_month": 199
+        }
+      ],
+      "price_checked": "2026-12-26",
+      "alternatives": [
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        },
+        {
+          "name": "Qwen",
+          "slug": "qwen",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/kimi/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/kimi/"
     }
   ]
 }

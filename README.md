@@ -2,16 +2,16 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[![33 Tools Covered](https://img.shields.io/badge/tools%20covered-33%20Tools%20Covered-6c5ce7)](#contents) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/en/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![36 Tools Covered](https://img.shields.io/badge/tools%20covered-36%20Tools%20Covered-6c5ce7)](#contents) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/en/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
 
-[![Chuzoly AI Alternatives directory: find free and cheaper alternatives to 33 paid AI tools](assets/preview.svg)](https://chuzoly.com/en/alternatives/)
+[![Chuzoly AI Alternatives directory: find free and cheaper alternatives to 36 paid AI tools](assets/preview.svg)](https://chuzoly.com/en/alternatives/)
 
 
 A curated list of **free and cheaper alternatives to 27 popular paid AI tools**, including ChatGPT, Claude, Midjourney, Canva, Cursor, Suno, Zapier and more. Every alternative comes from the checked tool catalog of [Chuzoly](https://chuzoly.com/en/), and the prices below are official prices verified on the vendors' pricing pages (October–December 2026). For interactive side-by-side comparisons, free-plan details and a monthly cost calculator, open the matching page on [Chuzoly AI Alternatives](https://chuzoly.com/en/alternatives/).
 
 ## Contents
 
-- [AI Chat & Writing](#ai-chat--writing) (7)
+- [AI Chat & Writing](#ai-chat--writing) (10)
 - [AI Search & Translation](#ai-search--translation) (3)
 - [Image & Design](#image--design) (5)
 - [Video & Audio](#video--audio) (7)
@@ -31,6 +31,9 @@ A curated list of **free and cheaper alternatives to 27 popular paid AI tools**,
 | **Google Gemini** | Google AI Plus RM23.99/mo · AI Pro RM97.99/mo · AI Ultra from RM429.99/mo (Malaysia prices) | ChatGPT · Claude · Microsoft Copilot · Perplexity · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/gemini/) |
 | **Grok (xAI)** | Plus US$8/mo · Premium US$30/mo · Super US$100/mo · Ultra US$200/mo (excl. taxes) | ChatGPT · Google Gemini · Claude · DeepSeek · Perplexity | [Compare →](https://chuzoly.com/en/alternatives/grok/) |
 | **DeepSeek** | No monthly subscription: web/app chat is free; API is pay-as-you-go per token | ChatGPT · Google Gemini · Claude · Kimi · Qwen | [Compare →](https://chuzoly.com/en/alternatives/deepseek/) |
+| **Qwen** | Free plan; paid-plan prices: see the official pricing page (not verified by Chuzoly) | DeepSeek · Kimi · ChatGPT · Google Gemini · Claude | [Compare →](https://chuzoly.com/en/alternatives/qwen/) |
+| **Meta AI** | Free to use for everyone (per Meta) | ChatGPT · Google Gemini · Claude · Grok (xAI) · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/meta-ai/) |
+| **Kimi** | Free US$0 · Plus US$19/mo · Pro US$39/mo · Max US$99/mo · Ultra US$199/mo (billed monthly) | DeepSeek · Qwen · ChatGPT · Claude · Google Gemini | [Compare →](https://chuzoly.com/en/alternatives/kimi/) |
 | **Grammarly** | Pro US$30/member/mo monthly, or US$12/member/mo billed annually | QuillBot · Wordtune · ChatGPT · Google Gemini · Claude | [Compare →](https://chuzoly.com/en/alternatives/grammarly/) |
 | **QuillBot** | Premium US$19.95/mo, or US$8.33/mo billed US$99.95/yr (varies by region) | Grammarly · Wordtune · ChatGPT · Claude · Google Gemini | [Compare →](https://chuzoly.com/en/alternatives/quillbot/) |
 
