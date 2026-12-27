@@ -2,9 +2,9 @@
   "name": "Awesome AI Alternatives",
   "maintained_by": "Chuzoly",
   "source": "https://chuzoly.com/en/alternatives/",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-27",
   "price_note": "Official prices verified on vendor pricing pages, Oct–Dec 2026. Tools billed in MYR show official Malaysia prices. Always confirm on the vendor site before paying.",
-  "count": 36,
+  "count": 39,
   "categories": [
     {
       "id": "chat-writing",
@@ -2110,6 +2110,177 @@
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/kimi/",
       "chuzoly_url_zh": "https://chuzoly.com/alternatives/kimi/"
+    },
+    {
+      "tool": "Character.AI",
+      "slug": "character-ai",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 7.92,
+      "official_price": {
+        "en": "Free US$0 · c.ai+ US$94.99/yr (billed annually) · monthly and lite prices: see the official pricing page",
+        "zh": "免费版 US$0 · c.ai+ 每年 US$94.99（按年付）· 按月付费和 lite 价格以官网为准"
+      },
+      "plans": [
+        {
+          "plan": "c.ai+ (yearly)",
+          "usd_per_month": 7.92,
+          "usd_per_year": 94.99
+        }
+      ],
+      "price_checked": "2026-12-27",
+      "alternatives": [
+        {
+          "name": "Poe",
+          "slug": "poe",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Grok (xAI)",
+          "slug": "grok",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/character-ai/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/character-ai/"
+    },
+    {
+      "tool": "Google AI Studio",
+      "slug": "google-ai-studio",
+      "category": "coding",
+      "category_name": {
+        "en": "Coding & App Builders",
+        "zh": "编程与应用生成"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 19.99,
+      "official_price": {
+        "en": "Free US$0 · Google AI Pro US$19.99/mo · Google AI Ultra from US$99.99/mo",
+        "zh": "免费版 US$0 · Google AI Pro US$19.99/月 · Google AI Ultra US$99.99/月起"
+      },
+      "plans": [
+        {
+          "plan": "Google AI Pro (monthly)",
+          "usd_per_month": 19.99
+        },
+        {
+          "plan": "Google AI Ultra 5x (from, monthly)",
+          "usd_per_month": 99.99
+        }
+      ],
+      "price_checked": "2026-12-27",
+      "alternatives": [
+        {
+          "name": "Poe",
+          "slug": "poe",
+          "free_plan": true
+        },
+        {
+          "name": "Dify",
+          "slug": "dify",
+          "free_plan": true,
+          "open_source": true
+        },
+        {
+          "name": "Lovable",
+          "slug": "lovable",
+          "free_plan": true
+        },
+        {
+          "name": "Replit",
+          "slug": "replit",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/google-ai-studio/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/google-ai-studio/"
+    },
+    {
+      "tool": "可灵 Kling AI",
+      "slug": "kling",
+      "category": "video-audio",
+      "category_name": {
+        "en": "Video & Audio",
+        "zh": "视频与音频"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 8.8,
+      "official_price": {
+        "en": "Standard US$8.8/mo · Pro US$32.56/mo · Premier US$181.99/mo · Ultra+ US$544.99/mo (regular monthly renewal prices)",
+        "zh": "Standard US$8.8/月 · Pro US$32.56/月 · Premier US$181.99/月 · Ultra+ US$544.99/月（常规按月续费价格）"
+      },
+      "plans": [
+        {
+          "plan": "Standard (monthly)",
+          "usd_per_month": 8.8
+        },
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 32.56
+        },
+        {
+          "plan": "Premier (monthly)",
+          "usd_per_month": 181.99
+        },
+        {
+          "plan": "Ultra+ (monthly)",
+          "usd_per_month": 544.99
+        }
+      ],
+      "price_checked": "2026-12-27",
+      "alternatives": [
+        {
+          "name": "Runway",
+          "slug": "runway",
+          "free_plan": true
+        },
+        {
+          "name": "Hailuo AI",
+          "slug": "hailuo",
+          "free_plan": "trial"
+        },
+        {
+          "name": "Google Veo",
+          "slug": "veo",
+          "free_plan": true
+        },
+        {
+          "name": "Luma AI",
+          "slug": "luma",
+          "free_plan": false
+        },
+        {
+          "name": "Pika",
+          "slug": "pika",
+          "free_plan": false
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/kling/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/kling/"
     }
   ]
 }
