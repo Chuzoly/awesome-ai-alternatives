@@ -2,9 +2,9 @@
   "name": "Awesome AI Alternatives",
   "maintained_by": "Chuzoly",
   "source": "https://chuzoly.com/en/alternatives/",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-31",
   "price_note": "Official prices verified on vendor pricing pages, Oct–Dec 2026. Tools billed in MYR show official Malaysia prices. Always confirm on the vendor site before paying.",
-  "count": 39,
+  "count": 42,
   "categories": [
     {
       "id": "chat-writing",
@@ -389,6 +389,11 @@
           "name": "Recraft",
           "slug": "recraft",
           "free_plan": true
+        },
+        {
+          "name": "Freepik (Magnific)",
+          "slug": "freepik",
+          "free_plan": true
         }
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/midjourney/",
@@ -498,6 +503,11 @@
         {
           "name": "Recraft",
           "slug": "recraft",
+          "free_plan": true
+        },
+        {
+          "name": "Freepik (Magnific)",
+          "slug": "freepik",
           "free_plan": true
         }
       ],
@@ -856,6 +866,11 @@
           "name": "Pika",
           "slug": "pika",
           "free_plan": false
+        },
+        {
+          "name": "Higgsfield",
+          "slug": "higgsfield",
+          "free_plan": true
         }
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/runway/",
@@ -1139,6 +1154,11 @@
           "name": "Canva",
           "slug": "canva",
           "free_plan": true
+        },
+        {
+          "name": "Cirrela",
+          "slug": "cirrela",
+          "free_plan": false
         }
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/capcut/",
@@ -2277,10 +2297,178 @@
           "name": "Pika",
           "slug": "pika",
           "free_plan": false
+        },
+        {
+          "name": "Higgsfield",
+          "slug": "higgsfield",
+          "free_plan": true
         }
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/kling/",
       "chuzoly_url_zh": "https://chuzoly.com/alternatives/kling/"
+    },
+    {
+      "tool": "Google Translate",
+      "slug": "google-translate",
+      "category": "search-translation",
+      "category_name": {
+        "en": "AI Search & Translation",
+        "zh": "AI 搜索与翻译"
+      },
+      "official_price_currency": null,
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Consumer website and app are free · separate developer API: Google Cloud Translation NMT US$20 per million characters after the first 500,000 characters each month",
+        "zh": "普通用户网站和 App 免费 · 开发者 API 另行计费：Google Cloud Translation NMT 每月前 500,000 个字符免费，超出部分每百万字符 US$20"
+      },
+      "plans": [],
+      "price_checked": "2026-12-31",
+      "alternatives": [
+        {
+          "name": "DeepL",
+          "slug": "deepl",
+          "free_plan": true
+        },
+        {
+          "name": "Immersive Translate",
+          "slug": "immersive-translate",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/google-translate/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/google-translate/"
+    },
+    {
+      "tool": "Freepik (Magnific)",
+      "slug": "freepik",
+      "category": "image-design",
+      "category_name": {
+        "en": "Image & Design",
+        "zh": "图片与设计"
+      },
+      "official_price_currency": "MYR",
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Free plan · Premium RM79/mo or RM660/yr · Plus RM178/mo or RM1,602/yr · Pro RM435/mo or RM3,915/yr (Malaysia prices, excl. tax)",
+        "zh": "有免费版 · Premium RM79/月或 RM660/年 · Plus RM178/月或 RM1,602/年 · Pro RM435/月或 RM3,915/年（马来西亚价格，不含税）"
+      },
+      "plans": [
+        {
+          "plan": "Premium (monthly)",
+          "myr": "RM79/mo"
+        },
+        {
+          "plan": "Premium (yearly)",
+          "myr": "RM660/yr"
+        },
+        {
+          "plan": "Plus (monthly)",
+          "myr": "RM178/mo"
+        },
+        {
+          "plan": "Plus (yearly)",
+          "myr": "RM1,602/yr"
+        },
+        {
+          "plan": "Pro (monthly)",
+          "myr": "RM435/mo"
+        },
+        {
+          "plan": "Pro (yearly)",
+          "myr": "RM3,915/yr"
+        }
+      ],
+      "price_checked": "2026-12-31",
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "free_plan": true
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "free_plan": true
+        },
+        {
+          "name": "Adobe Firefly",
+          "slug": "adobe-firefly",
+          "free_plan": true
+        },
+        {
+          "name": "Krea",
+          "slug": "krea",
+          "free_plan": true
+        },
+        {
+          "name": "Leonardo.Ai",
+          "slug": "leonardo",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/freepik/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/freepik/"
+    },
+    {
+      "tool": "豆包 Doubao",
+      "slug": "doubao",
+      "category": "chat-writing",
+      "category_name": {
+        "en": "AI Chat & Writing",
+        "zh": "AI 对话与写作"
+      },
+      "official_price_currency": "CNY",
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Free basic plan · China App Store auto-renewing: Standard CNY 68/mo or CNY 688/yr · Enhanced CNY 200/mo or CNY 2,048/yr · Professional CNY 500/mo or CNY 5,088/yr · other prices: see the official pricing page",
+        "zh": "基础版免费 · 中国区 App Store 自动续订：标准版 CNY 68/月或 CNY 688/年 · 加强版 CNY 200/月或 CNY 2,048/年 · 专业版 CNY 500/月或 CNY 5,088/年 · 其他价格以官网为准"
+      },
+      "plans": [],
+      "price_checked": "2026-12-31",
+      "alternatives": [
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "free_plan": true
+        },
+        {
+          "name": "Qwen",
+          "slug": "qwen",
+          "free_plan": true
+        },
+        {
+          "name": "Kimi",
+          "slug": "kimi",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/doubao/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/doubao/"
     }
   ]
 }

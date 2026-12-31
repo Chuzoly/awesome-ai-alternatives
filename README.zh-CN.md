@@ -2,18 +2,18 @@
 
 [English](README.md) | **简体中文**
 
-[![已收录 39 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-39%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![已收录 42 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-42%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
 
-[![Chuzoly AI 替代品目录：查找 39 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
+[![Chuzoly AI 替代品目录：查找 42 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
 
 
 这是一份**27 款热门付费 AI 工具的免费与平价替代清单**，涵盖 ChatGPT、Claude、Midjourney、Canva、Cursor、Suno、Zapier 等。所有替代品都来自 [Chuzoly](https://chuzoly.com/) 核对过的工具库，下面的价格均为在厂商官网价格页核实过的官方价格（2026 年 10–12 月）。想看交互式并排对比、免费版详情和每月费用计算器，请打开 [Chuzoly AI 替代品](https://chuzoly.com/alternatives/) 上对应的页面。
 
 ## 目录
 
-- [AI 对话与写作](#ai-对话与写作) (11)
-- [AI 搜索与翻译](#ai-搜索与翻译) (3)
-- [图片与设计](#图片与设计) (5)
+- [AI 对话与写作](#ai-对话与写作) (12)
+- [AI 搜索与翻译](#ai-搜索与翻译) (4)
+- [图片与设计](#图片与设计) (6)
 - [视频与音频](#视频与音频) (8)
 - [编程与应用生成](#编程与应用生成) (6)
 - [效率、会议与自动化](#效率会议与自动化) (6)
@@ -35,6 +35,7 @@
 | **Meta AI** | 所有人都可以免费使用（据 Meta 官网） | ChatGPT · Google Gemini · Claude · Grok (xAI) · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/meta-ai/) |
 | **Kimi** | 免费版 US$0 · Plus US$19/月 · Pro US$39/月 · Max US$99/月 · Ultra US$199/月（按月付） | DeepSeek · 通义千问 Qwen · ChatGPT · Claude · Google Gemini | [查看对比 →](https://chuzoly.com/alternatives/kimi/) |
 | **Character.AI** | 免费版 US$0 · c.ai+ 每年 US$94.99（按年付）· 按月付费和 lite 价格以官网为准 | Poe · ChatGPT · Google Gemini · Grok (xAI) · Claude | [查看对比 →](https://chuzoly.com/alternatives/character-ai/) |
+| **豆包 Doubao** | 基础版免费 · 中国区 App Store 自动续订：标准版 CNY 68/月或 CNY 688/年 · 加强版 CNY 200/月或 CNY 2,048/年 · 专业版 CNY 500/月或 CNY 5,088/年 · 其他价格以官网为准 | DeepSeek · 通义千问 Qwen · Kimi · ChatGPT · Google Gemini | [查看对比 →](https://chuzoly.com/alternatives/doubao/) |
 | **Grammarly** | Pro 每成员按月 US$30/月，或按年付 US$12/月 | QuillBot · Wordtune · ChatGPT · Google Gemini · Claude | [查看对比 →](https://chuzoly.com/alternatives/grammarly/) |
 | **QuillBot** | Premium US$19.95/月，或按年 US$8.33/月（每年 US$99.95；因地区而异） | Grammarly · Wordtune · ChatGPT · Claude · Google Gemini | [查看对比 →](https://chuzoly.com/alternatives/quillbot/) |
 
@@ -45,29 +46,31 @@
 | **Perplexity** | Pro 按年付 US$17/月 · Max 按年付 US$167/月 | ChatGPT · Google Gemini · Claude · Gemini Notebook（原 NotebookLM） · Consensus | [查看对比 →](https://chuzoly.com/alternatives/perplexity/) |
 | **Gemini Notebook（原 NotebookLM）** | 标准版免费 · 更高用量需 Google AI Plus US$4.99/月、Google AI Pro US$19.99/月、Google AI Ultra US$99.99/月起 | Perplexity · Elicit · Consensus · SciSpace（无免费版） · Google Gemini | [查看对比 →](https://chuzoly.com/alternatives/notebooklm/) |
 | **DeepL** | Individual US$10.49/月，或按年 US$8.74/月（每年 US$104.88）· Team 每用户 US$34.49/月 | 沉浸式翻译 Immersive Translate · ChatGPT · Google Gemini · Claude · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/deepl/) |
+| **Google Translate** | 普通用户网站和 App 免费 · 开发者 API 另行计费：Google Cloud Translation NMT 每月前 500,000 个字符免费，超出部分每百万字符 US$20 | DeepL · 沉浸式翻译 Immersive Translate · ChatGPT · Google Gemini · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/google-translate/) |
 
 ## 图片与设计
 
 | 付费工具 | 官方价格（已核实） | 免费与平价替代品 | 完整对比 |
 | --- | --- | --- | --- |
-| **Midjourney** | Basic US$10/月，或按年 US$8/月（每年 US$96）· Standard US$30/月 | Adobe Firefly · Leonardo.Ai · Ideogram · Krea · Recraft | [查看对比 →](https://chuzoly.com/alternatives/midjourney/) |
+| **Midjourney** | Basic US$10/月，或按年 US$8/月（每年 US$96）· Standard US$30/月 | Adobe Firefly · Leonardo.Ai · Ideogram · Krea · Recraft · Freepik (Magnific) | [查看对比 →](https://chuzoly.com/alternatives/midjourney/) |
 | **Adobe Firefly** | Standard RM47.96/月（含 SST）· Pro RM95.98/月（马来西亚价格） | Midjourney（无免费版） · Ideogram · Leonardo.Ai · Krea · Microsoft Designer | [查看对比 →](https://chuzoly.com/alternatives/adobe-firefly/) |
 | **Leonardo.Ai** | Essential US$12/月 · Premium US$30/月 · Ultimate US$60/月（按月付，不含税） | Midjourney（无免费版） · Ideogram · Adobe Firefly · Krea · Recraft | [查看对比 →](https://chuzoly.com/alternatives/leonardo/) |
-| **Canva** | Pro RM250/年（1 人）· Business RM420/年/人（马来西亚价格） | Adobe Express · Microsoft Designer · Kittl · Gamma · Recraft | [查看对比 →](https://chuzoly.com/alternatives/canva/) |
+| **Canva** | Pro RM250/年（1 人）· Business RM420/年/人（马来西亚价格） | Adobe Express · Microsoft Designer · Kittl · Gamma · Recraft · Freepik (Magnific) | [查看对比 →](https://chuzoly.com/alternatives/canva/) |
 | **Adobe Express** | Premium RM47.96/月（马来西亚价格） | Canva · Microsoft Designer · CapCut · Kittl · Recraft | [查看对比 →](https://chuzoly.com/alternatives/adobe-express/) |
+| **Freepik (Magnific)** | 有免费版 · Premium RM79/月或 RM660/年 · Plus RM178/月或 RM1,602/年 · Pro RM435/月或 RM3,915/年（马来西亚价格，不含税） | Canva · Adobe Express · Adobe Firefly · Krea · Leonardo.Ai | [查看对比 →](https://chuzoly.com/alternatives/freepik/) |
 
 ## 视频与音频
 
 | 付费工具 | 官方价格（已核实） | 免费与平价替代品 | 完整对比 |
 | --- | --- | --- | --- |
-| **Runway** | Standard US$15/月，或按年付 US$12/月 · Pro US$35/月 | 可灵 Kling AI（无免费版） · 海螺 AI Hailuo（仅免费试用） · Vidu · Luma AI（无免费版） · Pika（无免费版） | [查看对比 →](https://chuzoly.com/alternatives/runway/) |
+| **Runway** | Standard US$15/月，或按年付 US$12/月 · Pro US$35/月 | 可灵 Kling AI（无免费版） · 海螺 AI Hailuo（仅免费试用） · Vidu · Luma AI（无免费版） · Pika（无免费版） · Higgsfield | [查看对比 →](https://chuzoly.com/alternatives/runway/) |
 | **Descript** | Hobbyist 每人 US$24/月，或按年付每人 US$16/月 · Creator 每人 US$35/月 | CapCut · VEED · OpusClip · Adobe Podcast · Runway | [查看对比 →](https://chuzoly.com/alternatives/descript/) |
-| **CapCut** | Pro US$19.99/月，或 US$179.99/年（约 US$15/月）· Ultra US$79/月 | Descript · VEED · OpusClip · Adobe Express · Canva | [查看对比 →](https://chuzoly.com/alternatives/capcut/) |
+| **CapCut** | Pro US$19.99/月，或 US$179.99/年（约 US$15/月）· Ultra US$79/月 | Descript · VEED · OpusClip · Adobe Express · Canva · Cirrela（无免费版） | [查看对比 →](https://chuzoly.com/alternatives/capcut/) |
 | **HeyGen** | Creator US$29/月，或按年付 US$24/月 · Pro US$49/月起 | Synthesia · VEED · CapCut · Descript · ElevenLabs | [查看对比 →](https://chuzoly.com/alternatives/heygen/) |
 | **Synthesia** | Starter US$29/月，或按年 US$18/月（每年 US$216）· Pro US$89/月（标准美元价目；部分国家更低） | HeyGen · VEED · CapCut · Descript · Runway | [查看对比 →](https://chuzoly.com/alternatives/synthesia/) |
 | **ElevenLabs** | Starter US$6/月，或按年 US$5/月（每年 US$60）· Creator US$22/月（不含税） | Murf AI · Fish Audio · HeyGen · Adobe Podcast | [查看对比 →](https://chuzoly.com/alternatives/elevenlabs/) |
 | **Suno** | Pro US$10/月，或按年 US$8/月（每年 US$96）· Premier US$30/月 | Stable Audio · ACE Music · ElevenLabs · Fish Audio | [查看对比 →](https://chuzoly.com/alternatives/suno/) |
-| **可灵 Kling AI** | Standard US$8.8/月 · Pro US$32.56/月 · Premier US$181.99/月 · Ultra+ US$544.99/月（常规按月续费价格） | Runway · 海螺 AI Hailuo（仅免费试用） · Google Veo · Luma AI（无免费版） · Pika（无免费版） | [查看对比 →](https://chuzoly.com/alternatives/kling/) |
+| **可灵 Kling AI** | Standard US$8.8/月 · Pro US$32.56/月 · Premier US$181.99/月 · Ultra+ US$544.99/月（常规按月续费价格） | Runway · 海螺 AI Hailuo（仅免费试用） · Google Veo · Luma AI（无免费版） · Pika（无免费版） · Higgsfield | [查看对比 →](https://chuzoly.com/alternatives/kling/) |
 
 ## 编程与应用生成
 
