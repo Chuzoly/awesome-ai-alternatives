@@ -92,6 +92,11 @@
           "name": "DeepSeek",
           "slug": "deepseek",
           "free_plan": true
+        },
+        {
+          "name": "Seb AI",
+          "slug": "seb-ai",
+          "free_plan": true
         }
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/chatgpt/",
