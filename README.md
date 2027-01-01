@@ -26,7 +26,7 @@ A curated list of **free and cheaper alternatives to 27 popular paid AI tools**,
 
 | Paid tool | Official price (verified) | Free & cheaper alternatives | Full comparison |
 | --- | --- | --- | --- |
-| **ChatGPT** | Go US$8/mo · Plus US$20/mo · Pro from US$100/mo | Google Gemini · Claude · Perplexity · Microsoft Copilot · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/chatgpt/) |
+| **ChatGPT** | Go US$8/mo · Plus US$20/mo · Pro from US$100/mo | Google Gemini · Claude · Perplexity · Microsoft Copilot · DeepSeek · [Seb AI](https://sebaioffical.lovable.app) | [Compare →](https://chuzoly.com/en/alternatives/chatgpt/) |
 | **Claude** | Pro US$20/mo monthly, or US$17/mo billed yearly (US$200/yr) · Max US$100/mo | ChatGPT · Google Gemini · DeepSeek · Kimi · Perplexity | [Compare →](https://chuzoly.com/en/alternatives/claude/) |
 | **Google Gemini** | Google AI Plus RM23.99/mo · AI Pro RM97.99/mo · AI Ultra from RM429.99/mo (Malaysia prices) | ChatGPT · Claude · Microsoft Copilot · Perplexity · DeepSeek | [Compare →](https://chuzoly.com/en/alternatives/gemini/) |
 | **Grok (xAI)** | Plus US$8/mo · Premium US$30/mo · Super US$100/mo · Ultra US$200/mo (excl. taxes) | ChatGPT · Google Gemini · Claude · DeepSeek · Perplexity | [Compare →](https://chuzoly.com/en/alternatives/grok/) |
