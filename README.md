@@ -2,21 +2,22 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[![42 Tools Covered](https://img.shields.io/badge/tools%20covered-42%20Tools%20Covered-6c5ce7)](#contents) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/en/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![45 Tools Covered](https://img.shields.io/badge/tools%20covered-45%20Tools%20Covered-6c5ce7)](#contents) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/en/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
 
-[![Chuzoly AI Alternatives directory: find free and cheaper alternatives to 42 paid AI tools](assets/preview.svg)](https://chuzoly.com/en/alternatives/)
+[![Chuzoly AI Alternatives directory: find free and cheaper alternatives to 45 paid AI tools](assets/preview.svg)](https://chuzoly.com/en/alternatives/)
 
 
-A curated list of **free and cheaper alternatives to 27 popular paid AI tools**, including ChatGPT, Claude, Midjourney, Canva, Cursor, Suno, Zapier and more. Every alternative comes from the checked tool catalog of [Chuzoly](https://chuzoly.com/en/), and the prices below are official prices verified on the vendors' pricing pages (October–December 2026). For interactive side-by-side comparisons, free-plan details and a monthly cost calculator, open the matching page on [Chuzoly AI Alternatives](https://chuzoly.com/en/alternatives/).
+A curated list of **free and cheaper alternatives to 45 popular AI tools**, including ChatGPT, Claude, Midjourney, Canva, Cursor, Suno, Zapier and more. Every alternative comes from the checked tool catalog of [Chuzoly](https://chuzoly.com/en/), and the prices below are official prices verified on the vendors' pricing pages (October 2026–January 2027). For interactive side-by-side comparisons, free-plan details and a monthly cost calculator, open the matching page on [Chuzoly AI Alternatives](https://chuzoly.com/en/alternatives/).
 
 ## Contents
 
 - [AI Chat & Writing](#ai-chat--writing) (12)
 - [AI Search & Translation](#ai-search--translation) (4)
-- [Image & Design](#image--design) (6)
+- [Image & Design](#image--design) (8)
 - [Video & Audio](#video--audio) (8)
 - [Coding & App Builders](#coding--app-builders) (6)
 - [Productivity, Meetings & Automation](#productivity-meetings--automation) (6)
+- [Study & Learning](#study--learning) (1)
 - [More from Chuzoly](#more-from-chuzoly)
 - [Contributing](#contributing)
 
@@ -58,6 +59,8 @@ A curated list of **free and cheaper alternatives to 27 popular paid AI tools**,
 | **Canva** | Pro RM250/yr (1 person) · Business RM420/yr per person (Malaysia prices) | Adobe Express · Microsoft Designer · Kittl · Gamma · Recraft · Freepik (Magnific) | [Compare →](https://chuzoly.com/en/alternatives/canva/) |
 | **Adobe Express** | Premium RM47.96/mo (Malaysia price) | Canva · Microsoft Designer · CapCut · Kittl · Recraft | [Compare →](https://chuzoly.com/en/alternatives/adobe-express/) |
 | **Freepik (Magnific)** | Free plan · Premium RM79/mo or RM660/yr · Plus RM178/mo or RM1,602/yr · Pro RM435/mo or RM3,915/yr (Malaysia prices, excl. tax) | Canva · Adobe Express · Adobe Firefly · Krea · Leonardo.Ai | [Compare →](https://chuzoly.com/en/alternatives/freepik/) |
+| **Figma AI** | Free Starter plan · Professional Full seat US$16/mo, Dev US$12/mo, Collab US$3/mo, billed annually · Organization Full seat US$55/mo, Enterprise Full seat US$90/mo, billed annually · other prices: [official pricing](https://www.figma.com/pricing/) | Canva · v0 · Lovable · Affinity · Adobe Express | [Compare →](https://chuzoly.com/en/alternatives/figma-ai/) |
+| **Photoroom** | Free trial only · Pro US$12.99/mo or US$89.99/yr · Max US$34.99/mo or US$250/yr · Ultra US$99/mo or US$990/yr | Canva · Adobe Express · Clipdrop · Adobe Firefly · Freepik (Magnific) | [Compare →](https://chuzoly.com/en/alternatives/photoroom/) |
 
 ## Video & Audio
 
@@ -93,6 +96,12 @@ A curated list of **free and cheaper alternatives to 27 popular paid AI tools**,
 | **Otter.ai** | Pro US$16.99/user/mo, or US$8.33/user/mo billed annually · Business US$30/user/mo | Fireflies.ai · tl;dv · Granola · Notion | [Compare →](https://chuzoly.com/en/alternatives/otter/) |
 | **Zapier** | Professional from US$29.99/mo, or from US$19.99/mo billed annually (750 tasks) · Team from US$103.50/mo | Make · n8n · Dify · Coze · Botpress | [Compare →](https://chuzoly.com/en/alternatives/zapier/) |
 | **n8n** | Community Edition is free to self-host; n8n Cloud plans are billed in EUR (Starter 20€/mo, Pro 50€/mo billed annually) | Make · Zapier · Dify · Coze · Botpress | [Compare →](https://chuzoly.com/en/alternatives/n8n/) |
+
+## Study & Learning
+
+| Paid tool | Official price (verified) | Free & cheaper alternatives | Full comparison |
+| --- | --- | --- | --- |
+| **Quizlet** | Free account · Quizlet Plus monthly or annual subscription · see [official pricing](https://quizlet.com/upgrade) for current prices | Gemini Notebook (formerly NotebookLM) · ChatGPT · Google Gemini · Claude · Notion | [Compare →](https://chuzoly.com/en/alternatives/quizlet/) |
 
 ## More from Chuzoly
 

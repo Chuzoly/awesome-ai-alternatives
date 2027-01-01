@@ -2,9 +2,9 @@
   "name": "Awesome AI Alternatives",
   "maintained_by": "Chuzoly",
   "source": "https://chuzoly.com/en/alternatives/",
-  "updated_at": "2026-12-31",
-  "price_note": "Official prices verified on vendor pricing pages, Oct–Dec 2026. Tools billed in MYR show official Malaysia prices. Always confirm on the vendor site before paying.",
-  "count": 42,
+  "updated_at": "2027-01-01",
+  "price_note": "Official prices verified on vendor pricing pages, Oct 2026–Jan 2027. Tools billed in MYR show official Malaysia prices. Always confirm on the vendor site before paying.",
+  "count": 45,
   "categories": [
     {
       "id": "chat-writing",
@@ -35,6 +35,11 @@
       "id": "productivity",
       "name_en": "Productivity, Meetings & Automation",
       "name_zh": "效率、会议与自动化"
+    },
+    {
+      "id": "study",
+      "name_en": "Study & Learning",
+      "name_zh": "学习与教育"
     }
   ],
   "entries": [
@@ -2469,6 +2474,193 @@
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/doubao/",
       "chuzoly_url_zh": "https://chuzoly.com/alternatives/doubao/"
+    },
+    {
+      "tool": "Figma AI",
+      "slug": "figma-ai",
+      "category": "image-design",
+      "category_name": {
+        "en": "Image & Design",
+        "zh": "图片与设计"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 16,
+      "official_price": {
+        "en": "Free Starter plan · Professional Full seat US$16/mo, Dev US$12/mo, Collab US$3/mo, billed annually · Organization Full seat US$55/mo, Enterprise Full seat US$90/mo, billed annually · other prices: [official pricing](https://www.figma.com/pricing/)",
+        "zh": "免费 Starter 版 · Professional 年付：Full 席位 US$16/月、Dev US$12/月、Collab US$3/月 · Organization Full 席位 US$55/月、Enterprise Full 席位 US$90/月，均按年付 · 其他价格：[以官网为准](https://www.figma.com/pricing/)"
+      },
+      "plans": [
+        {
+          "plan": "Professional Full (yearly)",
+          "usd_per_month": 16
+        },
+        {
+          "plan": "Professional Dev (yearly)",
+          "usd_per_month": 12
+        },
+        {
+          "plan": "Professional Collab (yearly)",
+          "usd_per_month": 3
+        },
+        {
+          "plan": "Organization Full (yearly)",
+          "usd_per_month": 55
+        },
+        {
+          "plan": "Enterprise Full (yearly)",
+          "usd_per_month": 90
+        }
+      ],
+      "price_checked": "2027-01-01",
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "free_plan": true
+        },
+        {
+          "name": "v0",
+          "slug": "v0",
+          "free_plan": true
+        },
+        {
+          "name": "Lovable",
+          "slug": "lovable",
+          "free_plan": true
+        },
+        {
+          "name": "Affinity",
+          "slug": "affinity",
+          "free_plan": true
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/figma-ai/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/figma-ai/"
+    },
+    {
+      "tool": "Quizlet",
+      "slug": "quizlet",
+      "category": "study",
+      "category_name": {
+        "en": "Study & Learning",
+        "zh": "学习与教育"
+      },
+      "official_price_currency": null,
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Free account · Quizlet Plus monthly or annual subscription · see [official pricing](https://quizlet.com/upgrade) for current prices",
+        "zh": "免费账户 · Quizlet Plus 可按月或按年订阅 · [价格以官网为准](https://quizlet.com/upgrade)"
+      },
+      "plans": [],
+      "price_checked": "2027-01-01",
+      "alternatives": [
+        {
+          "name": "Gemini Notebook (formerly NotebookLM)",
+          "slug": "notebooklm",
+          "free_plan": true
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "free_plan": true
+        },
+        {
+          "name": "Notion",
+          "slug": "notion",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/quizlet/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/quizlet/"
+    },
+    {
+      "tool": "Photoroom",
+      "slug": "photoroom",
+      "category": "image-design",
+      "category_name": {
+        "en": "Image & Design",
+        "zh": "图片与设计"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 7.5,
+      "official_price": {
+        "en": "Free trial only · Pro US$12.99/mo or US$89.99/yr · Max US$34.99/mo or US$250/yr · Ultra US$99/mo or US$990/yr",
+        "zh": "仅免费试用 · Pro US$12.99/月或 US$89.99/年 · Max US$34.99/月或 US$250/年 · Ultra US$99/月或 US$990/年"
+      },
+      "plans": [
+        {
+          "plan": "Pro (monthly)",
+          "usd_per_month": 12.99
+        },
+        {
+          "plan": "Pro (yearly)",
+          "usd_per_month": 7.5,
+          "usd_per_year": 89.99
+        },
+        {
+          "plan": "Max (monthly)",
+          "usd_per_month": 34.99
+        },
+        {
+          "plan": "Max (yearly)",
+          "usd_per_month": 20.99,
+          "usd_per_year": 250
+        },
+        {
+          "plan": "Ultra (monthly)",
+          "usd_per_month": 99
+        },
+        {
+          "plan": "Ultra (yearly)",
+          "usd_per_month": 82.5,
+          "usd_per_year": 990
+        }
+      ],
+      "price_checked": "2027-01-01",
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "free_plan": true
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "free_plan": true
+        },
+        {
+          "name": "Clipdrop",
+          "slug": "clipdrop",
+          "free_plan": true
+        },
+        {
+          "name": "Adobe Firefly",
+          "slug": "adobe-firefly",
+          "free_plan": true
+        },
+        {
+          "name": "Freepik (Magnific)",
+          "slug": "freepik",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/photoroom/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/photoroom/"
     }
   ]
 }
