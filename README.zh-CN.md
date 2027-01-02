@@ -27,7 +27,7 @@
 
 | 付费工具 | 官方价格（已核实） | 免费与平价替代品 | 完整对比 |
 | --- | --- | --- | --- |
-| **ChatGPT** | Go US$8/月 · Plus US$20/月 · Pro US$100/月起 | Google Gemini · Claude · Perplexity · Microsoft Copilot · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/chatgpt/) |
+| **ChatGPT** | Go US$8/月 · Plus US$20/月 · Pro US$100/月起 | Google Gemini · Claude · Perplexity · Microsoft Copilot · DeepSeek · [Seb AI](https://sebaioffical.lovable.app) | [查看对比 →](https://chuzoly.com/alternatives/chatgpt/) |
 | **Claude** | Pro 按月 US$20/月，或按年 US$17/月（每年 US$200）· Max US$100/月 | ChatGPT · Google Gemini · DeepSeek · Kimi · Perplexity | [查看对比 →](https://chuzoly.com/alternatives/claude/) |
 | **Google Gemini** | Google AI Plus RM23.99/月 · AI Pro RM97.99/月 · AI Ultra RM429.99/月起（马来西亚价格） | ChatGPT · Claude · Microsoft Copilot · Perplexity · DeepSeek | [查看对比 →](https://chuzoly.com/alternatives/gemini/) |
 | **Grok (xAI)** | Plus US$8/月 · Premium US$30/月 · Super US$100/月 · Ultra US$200/月（不含税） | ChatGPT · Google Gemini · Claude · DeepSeek · Perplexity | [查看对比 →](https://chuzoly.com/alternatives/grok/) |
