@@ -2,9 +2,9 @@
   "name": "Awesome AI Alternatives",
   "maintained_by": "Chuzoly",
   "source": "https://chuzoly.com/en/alternatives/",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "price_note": "Official prices verified on vendor pricing pages, Oct 2026–Jan 2027. Tools billed in MYR show official Malaysia prices. Always confirm on the vendor site before paying.",
-  "count": 45,
+  "count": 48,
   "categories": [
     {
       "id": "chat-writing",
@@ -2661,6 +2661,187 @@
       ],
       "chuzoly_url_en": "https://chuzoly.com/en/alternatives/photoroom/",
       "chuzoly_url_zh": "https://chuzoly.com/alternatives/photoroom/"
+    },
+    {
+      "tool": "Zoom",
+      "slug": "zoom",
+      "category": "productivity",
+      "category_name": {
+        "en": "Productivity, Meetings & Automation",
+        "zh": "效率、会议与自动化"
+      },
+      "official_price_currency": "MYR",
+      "official_price_usd": null,
+      "official_price": {
+        "en": "Free Basic plan · Workplace Pro RM60.18/user/mo · Workplace Business RM77.92/user/mo (Malaysia, billed annually, excluding taxes and fees) · other prices: [official pricing](https://zoom.us/pricing)",
+        "zh": "免费 Basic 版 · Workplace Pro RM60.18/用户/月 · Workplace Business RM77.92/用户/月（马来西亚价格，按年付，不含税费）· 其他价格：[以官网为准](https://zoom.us/pricing)"
+      },
+      "plans": [
+        {
+          "plan": "Workplace Pro (yearly)",
+          "myr": "RM60.18/mo"
+        },
+        {
+          "plan": "Workplace Business (yearly)",
+          "myr": "RM77.92/mo"
+        }
+      ],
+      "price_checked": "2027-01-02",
+      "alternatives": [
+        {
+          "name": "Google Meet",
+          "slug": "google-meet",
+          "free_plan": true
+        },
+        {
+          "name": "Microsoft Teams",
+          "slug": "microsoft-teams",
+          "free_plan": true
+        },
+        {
+          "name": "Otter.ai",
+          "slug": "otter",
+          "free_plan": true
+        },
+        {
+          "name": "Fireflies.ai",
+          "slug": "fireflies",
+          "free_plan": true
+        },
+        {
+          "name": "tl;dv",
+          "slug": "tldv",
+          "free_plan": true
+        },
+        {
+          "name": "Granola",
+          "slug": "granola",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/zoom/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/zoom/"
+    },
+    {
+      "tool": "HubSpot",
+      "slug": "hubspot",
+      "category": "productivity",
+      "category_name": {
+        "en": "Productivity, Meetings & Automation",
+        "zh": "效率、会议与自动化"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 7,
+      "official_price": {
+        "en": "Free plan for up to 2 users · Marketing Hub Starter, new-customer discount: from US$7/seat/mo monthly or from US$10/seat/mo paid annually; regular price US$20/seat/mo · other prices: [official pricing](https://www.hubspot.com/pricing/marketing)",
+        "zh": "免费版最多 2 名用户 · Marketing Hub Starter 新客户优惠：按月付 US$7/席位/月起，按年付 US$10/席位/月起；原价 US$20/席位/月 · 其他价格：[以官网为准](https://www.hubspot.com/pricing/marketing)"
+      },
+      "plans": [
+        {
+          "plan": "Marketing Hub Starter (new customers, monthly)",
+          "usd_per_month": 7
+        },
+        {
+          "plan": "Marketing Hub Starter (new customers, yearly)",
+          "usd_per_month": 10
+        }
+      ],
+      "price_checked": "2027-01-02",
+      "alternatives": [
+        {
+          "name": "Zoho CRM",
+          "slug": "zoho-crm",
+          "free_plan": true
+        },
+        {
+          "name": "Salesforce",
+          "slug": "salesforce",
+          "free_plan": true
+        },
+        {
+          "name": "Pipedrive",
+          "slug": "pipedrive",
+          "free_plan": "trial"
+        },
+        {
+          "name": "Freshsales",
+          "slug": "freshsales",
+          "free_plan": "trial"
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/hubspot/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/hubspot/"
+    },
+    {
+      "tool": "ClickUp",
+      "slug": "clickup",
+      "category": "productivity",
+      "category_name": {
+        "en": "Productivity, Meetings & Automation",
+        "zh": "效率、会议与自动化"
+      },
+      "official_price_currency": "USD",
+      "official_price_usd": 9,
+      "official_price": {
+        "en": "Free Forever plan · Per user/month, billed monthly: Core US$12, Business US$25, Max US$120 · Discounted yearly prices: Core US$9, Business US$17, Max US$100 · other prices: [official pricing](https://clickup.com/pricing)",
+        "zh": "永久免费版 · 按月付，每用户每月：Core US$12、Business US$25、Max US$120 · 按年付优惠价：Core US$9、Business US$17、Max US$100 · 其他价格：[以官网为准](https://clickup.com/pricing)"
+      },
+      "plans": [
+        {
+          "plan": "Core (monthly)",
+          "usd_per_month": 12
+        },
+        {
+          "plan": "Core (discounted yearly)",
+          "usd_per_month": 9
+        },
+        {
+          "plan": "Business (monthly)",
+          "usd_per_month": 25
+        },
+        {
+          "plan": "Business (discounted yearly)",
+          "usd_per_month": 17
+        },
+        {
+          "plan": "Max (monthly)",
+          "usd_per_month": 120
+        },
+        {
+          "plan": "Max (discounted yearly)",
+          "usd_per_month": 100
+        }
+      ],
+      "price_checked": "2027-01-02",
+      "alternatives": [
+        {
+          "name": "Notion",
+          "slug": "notion",
+          "free_plan": true
+        },
+        {
+          "name": "WPS Office",
+          "slug": "wps",
+          "free_plan": true
+        },
+        {
+          "name": "Microsoft Copilot",
+          "slug": "microsoft-copilot",
+          "free_plan": true
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "gemini",
+          "free_plan": true
+        },
+        {
+          "name": "Gemini Notebook (formerly NotebookLM)",
+          "slug": "notebooklm",
+          "free_plan": true
+        }
+      ],
+      "chuzoly_url_en": "https://chuzoly.com/en/alternatives/clickup/",
+      "chuzoly_url_zh": "https://chuzoly.com/alternatives/clickup/"
     }
   ]
 }

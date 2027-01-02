@@ -2,12 +2,12 @@
 
 [English](README.md) | **简体中文**
 
-[![已收录 45 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-45%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
+[![已收录 48 款](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95-48%20%E6%AC%BE-6c5ce7)](#目录) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Live Site: chuzoly.com](https://img.shields.io/badge/live%20site-chuzoly.com-blue)](https://chuzoly.com/alternatives/) [![Data: JSON](https://img.shields.io/badge/data-JSON-orange)](data/alternatives.json)
 
-[![Chuzoly AI 替代品目录：查找 45 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
+[![Chuzoly AI 替代品目录：查找 48 款付费 AI 工具的免费与平价替代品](assets/preview.svg)](https://chuzoly.com/alternatives/)
 
 
-这是一份**45 款热门 AI 工具的免费与平价替代清单**，涵盖 ChatGPT、Claude、Midjourney、Canva、Cursor、Suno、Zapier 等。所有替代品都来自 [Chuzoly](https://chuzoly.com/) 核对过的工具库，下面的价格均为在厂商官网价格页核实过的官方价格（2026 年 10 月至 2027 年 1 月）。想看交互式并排对比、免费版详情和每月费用计算器，请打开 [Chuzoly AI 替代品](https://chuzoly.com/alternatives/) 上对应的页面。
+这是一份**48 款热门 AI 工具的免费与平价替代清单**，涵盖 ChatGPT、Claude、Midjourney、Canva、Cursor、Suno、Zapier 等。所有替代品都来自 [Chuzoly](https://chuzoly.com/) 核对过的工具库，下面的价格均为在厂商官网价格页核实过的官方价格（2026 年 10 月至 2027 年 1 月）。想看交互式并排对比、免费版详情和每月费用计算器，请打开 [Chuzoly AI 替代品](https://chuzoly.com/alternatives/) 上对应的页面。
 
 ## 目录
 
@@ -16,7 +16,7 @@
 - [图片与设计](#图片与设计) (8)
 - [视频与音频](#视频与音频) (8)
 - [编程与应用生成](#编程与应用生成) (6)
-- [效率、会议与自动化](#效率会议与自动化) (6)
+- [效率、会议与自动化](#效率会议与自动化) (9)
 - [学习与教育](#学习与教育) (1)
 - [Chuzoly 更多内容](#chuzoly-更多内容)
 - [参与贡献](#参与贡献)
@@ -96,6 +96,9 @@
 | **Otter.ai** | Pro 每用户 US$16.99/月，或按年付每用户 US$8.33/月 · Business 每用户 US$30/月 | Fireflies.ai · tl;dv · Granola · Notion | [查看对比 →](https://chuzoly.com/alternatives/otter/) |
 | **Zapier** | Professional US$29.99/月起，或按年付 US$19.99/月起（750 个任务）· Team US$103.50/月起 | Make · n8n · Dify · Coze（扣子国际版） · Botpress | [查看对比 →](https://chuzoly.com/alternatives/zapier/) |
 | **n8n** | 社区版可免费自托管；n8n Cloud 按欧元计费（Starter 20€/月、Pro 50€/月，按年付） | Make · Zapier · Dify · Coze（扣子国际版） · Botpress | [查看对比 →](https://chuzoly.com/alternatives/n8n/) |
+| **Zoom** | 免费 Basic 版 · Workplace Pro RM60.18/用户/月 · Workplace Business RM77.92/用户/月（马来西亚价格，按年付，不含税费）· 其他价格：[以官网为准](https://zoom.us/pricing) | Google Meet · Microsoft Teams · Otter.ai · Fireflies.ai · tl;dv · Granola | [查看对比 →](https://chuzoly.com/alternatives/zoom/) |
+| **HubSpot** | 免费版最多 2 名用户 · Marketing Hub Starter 新客户优惠：按月付 US$7/席位/月起，按年付 US$10/席位/月起；原价 US$20/席位/月 · 其他价格：[以官网为准](https://www.hubspot.com/pricing/marketing) | Zoho CRM · Salesforce · Pipedrive（仅免费试用） · Freshsales（仅免费试用） | [查看对比 →](https://chuzoly.com/alternatives/hubspot/) |
+| **ClickUp** | 永久免费版 · 按月付，每用户每月：Core US$12、Business US$25、Max US$120 · 按年付优惠价：Core US$9、Business US$17、Max US$100 · 其他价格：[以官网为准](https://clickup.com/pricing) | Notion · WPS Office · Microsoft Copilot · Google Gemini · Gemini Notebook（原 NotebookLM） | [查看对比 →](https://chuzoly.com/alternatives/clickup/) |
 
 ## 学习与教育
 
